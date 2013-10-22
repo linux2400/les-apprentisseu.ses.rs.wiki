@@ -35,6 +35,8 @@ La colonne de gauche permet de filtrer les résultats.
 
 ## Présentation d'une entrée
 
+![zoning de la page d'une entrée](http://farm6.staticflickr.com/5529/10429201166_eba497028d.jpg)
+
 # Les annotations
 
 Ici on ne note jamais, on annote!
