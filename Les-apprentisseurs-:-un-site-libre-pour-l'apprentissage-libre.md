@@ -10,14 +10,11 @@ Devenons tous des apprentisseurs.
 
 # Concepts clés
 
-Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être apprises.
+* Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être apprises.
 Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpture en bronze, ou, bien sûr, d'une personne humaine.
-
-Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre.
-
-Un **parcours** est une facon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment...
-
-Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques.
+* Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre.
+* Un **parcours** est une facon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment...
+* Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques.
 
 # Organisation du site
 
