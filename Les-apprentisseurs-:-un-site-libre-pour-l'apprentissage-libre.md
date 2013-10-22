@@ -22,7 +22,8 @@ Le site se présente avant tout comme un répertoire de sources annotées, de pa
 Ce répertoire est accessible sous forme de wiki, toutes les entrées étant créables et modifiables à tout moment par les utilisateurs eux-mêmes.
 
 ## La page d'accueil
-![zoning de la page d'accueil](http://www.flickr.com/photos/linux2400/10418828414/)
+[url=http://www.flickr.com/photos/linux2400/10418828414/][img]http://farm3.staticflickr.com/2852/10418828414_839645ce39.jpg[/img][/url]
+[url=http://www.flickr.com/photos/linux2400/10418828414/]accueil[/url] by [url=http://www.flickr.com/people/linux2400/]linux2400[/url], on Flickr
 ## Résultats d'une recherche
 
 ## Présentation d'une entrée
