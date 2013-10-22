@@ -60,4 +60,5 @@ c'est-à-dire respectant la charte suivante.
 
 * [Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
 * [Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
-
+* *La production de l'idéologie doninante*, Pierre Bourdieu et Luc Boltanski, Raisons d'agir (2009)
+* *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975)
