@@ -58,6 +58,6 @@ c'est-à-dire respectant la charte suivante.
 
 # Quelques références
 
-[Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
-[Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
+* [Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
+* [Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
 
