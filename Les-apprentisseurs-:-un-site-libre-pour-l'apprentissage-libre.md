@@ -5,24 +5,45 @@ Il y a les idées, les savoirs, les désirs, les arts.
 Développons l'apprentissage à tous les niveaux.
 Devenons tous des apprentisseurs.
 
-# La plate-forme
-
-## Concepts clés
+# Concepts clés
 
 Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être apprises.
 Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpture en bronze, ou, bien sûr, d'une personne humaine.
 
-Une **annotation** est un petit ajout modifiant une source pour la rendre plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre.
+Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre.
 
 Un **parcours** est une facon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment...
 
 Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques.
 
-## Organisation du site
+# Organisation du site
 
-Le site se présente avant tout comme un répertoire de sources, de parcours et de plates-formes, 
+Le site se présente avant tout comme un répertoire de sources annotées, de parcours et de plates-formes, dans lequel les utilisateurs font des recherches pour avoir accès aux apprentissages souhaités.
+Ce répertoire est accessible sous forme de wiki, toutes les entrées étant créables et modifiables à tout moment par les utilisateurs eux-mêmes.
 
-# La charte
+## La page d'accueil
+
+## Résultats d'une recherche
+
+## Présentation d'une entrée
+
+# Annoter
+
+Ici on ne note jamais, on annote!
+Annoter, c'est modifier une source en y ajoutant une touche personnelle, sûrement subjective, qui va sans doute la rendre détestable à certains utilisateurs, géniale à d'autres, mais en tout cas plus riche.
+
+## Pour les textes
+
+L'annotation d'un texte est la plus facile à comprendre puisqu'il s'agit d'une pratique courante dans l'apprentissage classique: on souligne, on surligne, on gribouille dans la marge.
+Pourquoi ne pas rendre public le résultat de tout ce travail, et en faire profiter les autres?
+
+## Pour les personnes
+
+# Stéréotypes d'utilisation
+
+## 
+
+# Charte
 
 La plate-forme vise à développer les apprentissages libres,
 c'est-à-dire respectant la charte suivante.
