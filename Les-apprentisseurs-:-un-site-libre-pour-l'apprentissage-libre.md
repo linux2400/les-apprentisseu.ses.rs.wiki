@@ -27,6 +27,12 @@ Ce répertoire est accessible sous forme de wiki, toutes les entrées étant cr�
 
 ## Résultats d'une recherche
 
+La page de résultats présente les entrées correspondant à la recherche effectuée,
+en utilisant un code couleur pour distinguer les plates-formes, les parcours et les sources.
+La colonne de gauche permet de filtrer les résultats.
+
+![zoning de la page de résultats](http://farm6.staticflickr.com/5479/10422008805_d2966d9132.jpg)
+
 ## Présentation d'une entrée
 
 # Annoter
