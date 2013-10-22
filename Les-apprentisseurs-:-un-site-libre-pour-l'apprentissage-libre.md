@@ -35,21 +35,79 @@ La colonne de gauche permet de filtrer les résultats.
 
 ## Présentation d'une entrée
 
-# Annoter
+# Les annotations
 
 Ici on ne note jamais, on annote!
 Annoter, c'est modifier une source en y ajoutant une touche personnelle, sûrement subjective, qui va sans doute la rendre détestable à certains utilisateurs, géniale à d'autres, mais en tout cas plus riche.
+Annoter, c'est tisser des liens entre différentes sources, les faire dialoguer, bref c'est un premier pas vers l'apprentissage.
 
 ## Pour les textes
 
-L'annotation d'un texte est la plus facile à comprendre puisqu'il s'agit d'une pratique courante dans l'apprentissage classique: on souligne, on surligne, on gribouille dans la marge.
+L'annotation d'un texte est la plus facile à comprendre puisqu'elle est d'usage courant dans le cadre de  l'apprentissage classique: on souligne, on surligne, on gribouille dans la marge.
 Pourquoi ne pas rendre public le résultat de tout ce travail, et en faire profiter les autres?
+Et pourquoi se limiter à des annotations textuelles?
+Un texte pourrait aussi être annoté par une vidéo, par une image, par un son.
+
+Et même: quand une personne lit un texte devant nous, le texte n'est plus seulement un texte.
+Il y a des intentions, des accents, bref une facon de transmettre le contenu du texte.
+On peut donc dire aussi que la personne annote le texte pour nous en temps réel!
+
+## Pour les documents audiovisuels
+
+L'annotation de vidéos par du texte où des liens est proposée par [YouTube](http://www.youtube.com/t/annotations_about) depuis peu,
+de même que l'annotation de contenu audio par du texte par [SoundCloud](http://www.youtube.com/watch?v=SmvJqO5MoT8).
+L'annotation d'images par du texte est pratiquée quasiment depuis l'invention des arts graphiques, est devenue un élément incontournable des réseaux sociaux type Facebook.
+Et bien sûr, encore une fois, rien ne vaut l'annotation par une ou plusieurs humains, qui savent donner vie aux image avec leurs corps ou avec leurs voix.
 
 ## Pour les personnes
 
-# Stéréotypes d'utilisation
+Les personnes peuvent annoter des contenus multimédias, c'est maintenant clair.
+Mais alors, qu'est-ce qu'annoter une personne, si ce n'est pas la noter, l'évaluer?
+Rappelez vous les gribouillis dans la marge: ils attirent l'attention sur certains points importants, ils expriment des enthousiasmes, des désaccords, bref ils répondent à la question "Qu'est-ce que ce texte a à nous apprendre?".
+Eh bien, pour les personnes, bah c'est pareil.
 
-## 
+# Quelques stéréotypes d'utilisation
+
+## Le cours particulier à but lucratif
+
+Lucile Pujot de Caen, sait jouer de la guitare et aimerait gagner un peu d'argent en transmettant son savoir-faire et son art.
+Elle ne possède pas de site web, et communique par bouche à oreilles, petites annonces papier, et facebook.
+Elle, ou un de ses fans, pourra créer un parcours sur "Les apprentisseurs" qui non seulement donnera accès à toutes les informations permettant de la joindre, augmentant ainsi de beaucoup sa visibilité, mais permettra aussi, dans un second temps, de:
+* consulter les annotations des apprenants afin d'adapter au mieux le contenu des cours,
+* tisser des liens sociaux entre les personnes ayant suivi son enseignement,
+* pointer vers des contenus éducatifs liés (partitions, méthodes),
+* créer des contacts avec d'autres enseignants afin de monter, pourquoi pas, un collectif,
+* mieux organiser l'enseignement grâce aux applications agenda, forum, etc,
+* exploiter les outils numériques pour explorer de nouvelles voies d'enseignement (vidéoconférence par exemple)
+
+## L'association locale à mission éducative
+
+L'association "La Ménagerie", plate-forme du théâtre francophone à Berlin,
+propose de nombreux ateliers de théâtre francophone et franco-allemand, organise des évènements (représentations, rencontres, lectures...), et produit du contenu issu de sa réflexion et de ses activités propres (textes, vidéos, images) qu'elle aimerait diffuser largement.
+Elle possède déjà un [site web](http://www.lamenagerie.org), qu'elle a développé en interne, ainsi qu'un certain nombre d'outils techniques (base de données des membres, mailing list, outils de communication divers,...).
+
+Une fois positionnées comme plate-forme sur "Les apprentisseurs", elle pourra
+* créer un espace où les différents parcours pédagogiques qu'elle propose auront leur place,
+* diffuser largement des contenus non commerciaux (textes, vidéos...),
+* enrichir son enseignement par ces mêmes contenus,
+* renforcer les liens entre ses membres en utilisant les applications forum, mailing list, etc,
+* renforcer également les interfaces entre les différents parcours disponibles, et peut-être inciter à l'apparition de nouveaux parcours,
+* attirer de nouveaux membres, qu'ils soient enseignants, apprenants, ou les deux,
+* garder facilement la trace de ses activitées passées.
+
+En tant qu'individus, les membres ou plus largement le public de l'association bénéficiera aussi
+* d'une trace publique de leur engagement avec l'association,
+* d'un nouvel espace d'expression libre et libérateur.
+
+## L'apprentissage mutuel
+
+Vélorution, collectif luttant pour les modes de transport non polluants, organise des activités d'auto-construction et d'auto-réparation de vélos.
+Il s'agit là bien entendu d'activités d'apprentissage, bien qu'il n'y ait pas à proprement parler d'enseignant!
+
+En plus des avantages qui sont les mêmes que pour une association éducative vus plus haut, Vélorution bénéficiera plein pot de la structure horizontale du site, sous forme de wiki, qui permettra à tous les membres du collectif de modifier les informations de n'importe quel ordinateur connecté à internet. 
+Les membres pourront ainsi partager plus facilement leurs expériences d'apprentissage, et le grand réseau de partage qu'est déjà l'association sera renforcé.
+
+Parmi les milliers de manuels et vidéos concernant la réparation de vélos qui sont disponibles en ligne, un certain nombre pourra être sélectionné, annoté par les membres, en tenant compte des spécificités de l'atelier vélorution (outils disponibles,...) ce qui les rendra beaucoup plus utiles.
 
 # Charte
 
