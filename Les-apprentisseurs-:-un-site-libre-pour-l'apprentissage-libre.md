@@ -56,7 +56,8 @@ c'est-à-dire respectant la charte suivante.
 4. Les contenus immatériels de tous types produits dans le cadre de l'apprentissage sont en accès ouvert à tous et ne peuvent être utilisés à des fins marchandes.
 5. Les informations tenant à la vie privée des personnes impliquées ne sont pas divulguées contre leur gré.
 
-# Quelques liens
+# Quelques références
 
 [Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
+[Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
 
