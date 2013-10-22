@@ -22,7 +22,7 @@ Le site se présente avant tout comme un répertoire de sources annotées, de pa
 Ce répertoire est accessible sous forme de wiki, toutes les entrées étant créables et modifiables à tout moment par les utilisateurs eux-mêmes.
 
 ## La page d'accueil
-
+![zoning de la page d'accueil](http://www.flickr.com/photos/linux2400/10418828414/)
 ## Résultats d'une recherche
 
 ## Présentation d'une entrée
