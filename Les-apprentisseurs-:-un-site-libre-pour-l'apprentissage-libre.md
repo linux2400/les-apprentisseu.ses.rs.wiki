@@ -23,7 +23,7 @@ Ce répertoire est accessible sous forme de wiki, toutes les entrées étant cr�
 
 ## La page d'accueil
 
-![zoning de la page d'accueil](http://farm3.staticflickr.com/2852/10418828414_839645ce39.jpg)
+![zoning de la page d'accueil](http://farm6.staticflickr.com/5528/10423005174_58bb2667da.jpg)
 
 ## Résultats d'une recherche
 
