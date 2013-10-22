@@ -1,8 +1,11 @@
 # Note d'intention
 
 Il y a les envies d'apprendre.
+
 Il y a les idées, les savoirs, les désirs, les arts.
+
 Développons l'apprentissage à tous les niveaux.
+
 Devenons tous des apprentisseurs.
 
 # Concepts clés
