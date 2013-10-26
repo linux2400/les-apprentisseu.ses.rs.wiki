@@ -140,6 +140,7 @@ c'est-à-dire respectant la charte suivante.
 * [Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
 * *La production de l'idéologie doninante*, Pierre Bourdieu et Luc Boltanski, Raisons d'agir (2009)
 * *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975)
+* [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/doc-72.pdf) de *Peuple et culture*
 
 ## Sites internet
 
