@@ -8,6 +8,16 @@ Développons l'apprentissage à tous les niveaux.
 
 Devenons tous des apprentisseurs.
 
+# Résumé du projet
+
+1. Conception d'une plate-forme internet dédiée à l'apprentissage libre et rédaction d'une charte associée,
+2. Retours de personnes intérressées, appel à participation
+3. Développement technique d'une version minimale sans graphismes et déploiement beta
+4. Retours
+5. Développement d'une version publique
+6. Montage d'une structure de financement légère type fondation ou association
+7. Déploiement public 
+
 # Concepts clés
 
 * Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être apprises.
@@ -124,7 +134,49 @@ c'est-à-dire respectant la charte suivante.
 
 # Quelques références
 
+## Textes liés à l'éducation populaire, l'instruction publique, et l'apprentissage libre
+
 * [Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
 * [Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
 * *La production de l'idéologie doninante*, Pierre Bourdieu et Luc Boltanski, Raisons d'agir (2009)
 * *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975)
+
+## Sites internet
+
+### Horizontaux
+
+* [Wikiversity](www.wikiversity.org) : université libre entièrement en ligne sous forme de wiki.
+* [p2pu](p2pu.org) : université libre en ligne, tout le monde peut créer des cours mais c'est seulement en ligne
+* [TED ed](ed.ted.com) : interface en ligne pour ajouter des annotations aux vidéos youtube
+* [Skillshare](www.skillshare.com) : répertoire de classes aussi bien en ligne que hors ligne, mais ce n'est pas un wiki, et surtout les classes sont seulement ouvertes aux utilisateurs de skillshare, avec paiement en ligne...
+
+### Académiques
+
+* [udemy](https://www.udemy.com) : classes en ligne faites par des "experts" (prix de 0 à 500 euros sur page d'accueil)
+* [Saylor](www.saylor.org) : cours en ligne organisés sous forme de cursus (exemple: biologie, art...) avec examens en ligne à la fin. tout gratuit. basé essentiellement sur du contenu déjà existant en ligne
+* [ck-12](www.ck12.org) : semble être un repository de contenu mais pas très facile d'accès
+* [nalandau](www.nalandau.com) est un assemblage de vidéos de cours magistraux filmés 
+* [academic earth](academicearth.org) : répertoire de cours en ligne des universités américaines les plus réputées
+* [Coursera](www.coursera.org) : plate-forme de MOOC
+* [eDX](www.edx.org) : idem
+* [udacity](www.udacity.org) : idem
+
+### Commerciaux
+
+* [floqq](www.floqq.com) : marché en ligne pour vidéos pédagogiques payantes
+* [learn to be](www.learntobe.org) : mettre en contact des tuteurs volontaires avec des élèves en difficulté
+* [code school](https://www.codeschool.com) : école d'apprentissage de la programmation en ligne, payante
+* [open sesame](https://www.opensesame.com) : online training course for your business
+
+## Collectifs
+
+* [Vent debout](www.vent-debout.org)
+* [Le pavé](www.scoplepave.org)
+* [L'engrenage](http://lengrenage.blogspot.com/)
+* [L'orage](www.scoplorage.org)
+
+## Institutions
+
+* [Ligue de l'enseignement](www.laligue.org)
+* [Open Knowledge Foundation](okfn.org)
+* [Peuple et culture](http://www.peuple-et-culture.org/)
