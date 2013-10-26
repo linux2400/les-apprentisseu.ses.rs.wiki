@@ -141,6 +141,7 @@ c'est-à-dire respectant la charte suivante.
 * *La production de l'idéologie doninante*, Pierre Bourdieu et Luc Boltanski, Raisons d'agir (2009)
 * *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975)
 * [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/doc-72.pdf) de *Peuple et culture*
+* *Histoire des bourses du travail*, Fernand Pelloutier (1901) [gallica](http://gallica.bnf.fr/ark:/12148/bpt6k23555r/)
 
 ## Sites internet
 
