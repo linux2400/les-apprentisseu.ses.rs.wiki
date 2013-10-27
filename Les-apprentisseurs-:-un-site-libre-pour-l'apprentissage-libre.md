@@ -25,6 +25,7 @@ Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpt
 * Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre.
 * Un **parcours** est une facon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment...
 * Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques.
+* Une **initiative** est l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage.
 
 # Organisation du site
 
@@ -48,9 +49,21 @@ La colonne de gauche permet de filtrer les résultats.
 
 ![zoning de la page de résultats](http://farm6.staticflickr.com/5479/10422008805_d2966d9132.jpg)
 
-## Présentation d'une entrée
+## Page d'une plate-forme
 
 ![zoning de la page d'une entrée](http://farm6.staticflickr.com/5529/10429201166_eba497028d.jpg)
+
+## Page d'un parcours
+
+## Page d'une initiative
+
+## Page d'une source texte
+
+## Page d'une source image
+
+## Page d'une source vidéo
+
+## Page d'une source humaine
 
 # Les annotations
 
