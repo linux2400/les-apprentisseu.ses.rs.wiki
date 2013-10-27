@@ -136,7 +136,7 @@ c'est-à-dire respectant la charte suivante.
 
 ## Textes
 
-### Éducation populaire, instruction publique et apprentissage libre
+### Histoire de l'éducation populaire, de l'instruction publique et et de l'apprentissage libre
 
 * [Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
 * [Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
@@ -147,13 +147,14 @@ c'est-à-dire respectant la charte suivante.
 
 ### Techniques d'apprentissage
 
-* [Turning education upside down](http://opinionator.blogs.nytimes.com/2013/10/09/turning-education-upside-down/?_r=2), New York Times du 9.10.2013
-
+* [Turning education upside down](http://opinionator.blogs.nytimes.com/2013/10/09/turning-education-upside-down/?_r=2), Tina Rosenberg, post du 9.10.2013
+* [In ‘Flipped’ Classrooms, a Method for Mastery](http://opinionator.blogs.nytimes.com/2013/10/23/in-flipped-classrooms-a-method-for-mastery/), Tina Rosenberg, post du 23.10.2013
+* [Learning for mastery](http://programs.honolulu.hawaii.edu/intranet/sites/programs.honolulu.hawaii.edu.intranet/files/upstf-student-success-bloom-1968.pdf), Benjamin Bloom, UCLA CSEIP (1968)
+* *Free to learn*, Peter Gray (2013) (voir aussi l'article [School is a prison — and damaging our kids ](http://www.salon.com/2013/08/26/school_is_a_prison_and_damaging_our_kids/))
 
 ## Radio
 
 * [Les pieds sur terre du 24.10.2013](http://www.franceculture.fr/emission-les-pieds-sur-terre-plongee-dans-la-piscine-de-l-ecole-42-2013-10-24) : plongée dans la piscine de l'école 42, par Émilie Chaudet et Séverine Cassar. 
-
 
 ## Sites internet
 
@@ -183,15 +184,13 @@ c'est-à-dire respectant la charte suivante.
 * [code school](https://www.codeschool.com) : école d'apprentissage de la programmation en ligne, payante
 * [open sesame](https://www.opensesame.com) : online training course for your business
 
-## Collectifs
+## Collectifs et associations militantes
 
 * [Vent debout](www.vent-debout.org)
 * [Le pavé](www.scoplepave.org)
 * [L'engrenage](http://lengrenage.blogspot.com/)
 * [L'orage](www.scoplorage.org)
-
-## Institutions
-
 * [Ligue de l'enseignement](www.laligue.org)
 * [Open Knowledge Foundation](okfn.org)
 * [Peuple et culture](http://www.peuple-et-culture.org/)
+* [Alternative to school](http://alternativestoschool.com/)
