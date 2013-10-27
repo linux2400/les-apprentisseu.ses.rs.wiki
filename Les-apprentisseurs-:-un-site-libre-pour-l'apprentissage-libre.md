@@ -151,6 +151,7 @@ c'est-à-dire respectant la charte suivante.
 * [In ‘Flipped’ Classrooms, a Method for Mastery](http://opinionator.blogs.nytimes.com/2013/10/23/in-flipped-classrooms-a-method-for-mastery/), Tina Rosenberg, post du 23.10.2013
 * [Learning for mastery](http://programs.honolulu.hawaii.edu/intranet/sites/programs.honolulu.hawaii.edu.intranet/files/upstf-student-success-bloom-1968.pdf), Benjamin Bloom, UCLA CSEIP (1968)
 * *Free to learn*, Peter Gray (2013) (voir aussi l'article [School is a prison — and damaging our kids ](http://www.salon.com/2013/08/26/school_is_a_prison_and_damaging_our_kids/))
+* *Le maître ignorant*, Jacques Rancière (1987)
 
 ## Radio
 
