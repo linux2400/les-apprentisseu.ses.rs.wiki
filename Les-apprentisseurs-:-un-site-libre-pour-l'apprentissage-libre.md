@@ -30,6 +30,11 @@ Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpt
 
 Le site se présente avant tout comme un répertoire de sources annotées, de parcours et de plates-formes, dans lequel les utilisateurs font des recherches pour avoir accès aux apprentissages souhaités.
 Ce répertoire est accessible sous forme de wiki, toutes les entrées étant créables et modifiables à tout moment par les utilisateurs eux-mêmes.
+La distinction entre *sources*, *parcours* et *plates-formes* est soulignée par un code couleur repris sur toutes les pages du site (le choix des couleurs n'a pas encore été fait).
+
+Pour chaque type de source, un visionneur adapté à la présence d'annotations sera proposé. Les données seront autant que possible stockées sur des sites extérieurs, et seules les annotations seront ajoutées à la volée lors du visionnage. L'interface devra aussi permettre la modification et l'ajout d'annotations.
+
+Les parcours et les plates-formes seront représentées par des espaces organisés comme des bureaux virtuels, où pourront être disposées des applets, chacune répondant à une fonction bien précise : agenda, forum, source... Pour représenter au mieux le parcours ou la plate-forme, les applets pourront être déplacées sur le bureau virtuel et leurs relations pourront être indiquées grâce à des connecteurs graphiques (lignes, flèches...).
 
 ## La page d'accueil
 
