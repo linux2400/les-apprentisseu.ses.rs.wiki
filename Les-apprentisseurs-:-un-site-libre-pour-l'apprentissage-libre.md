@@ -134,7 +134,9 @@ c'est-à-dire respectant la charte suivante.
 
 # Quelques références
 
-## Textes liés à l'éducation populaire, l'instruction publique, et l'apprentissage libre
+## Textes
+
+### Éducation populaire, instruction publique et apprentissage libre
 
 * [Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
 * [Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
@@ -142,6 +144,16 @@ c'est-à-dire respectant la charte suivante.
 * *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975)
 * [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/doc-72.pdf) de *Peuple et culture*
 * *Histoire des bourses du travail*, Fernand Pelloutier (1901) [gallica](http://gallica.bnf.fr/ark:/12148/bpt6k23555r/)
+
+### Techniques d'apprentissage
+
+* [Turning education upside down](http://opinionator.blogs.nytimes.com/2013/10/09/turning-education-upside-down/?_r=2), New York Times du 9.10.2013
+
+
+## Radio
+
+* [Les pieds sur terre du 24.10.2013](http://www.franceculture.fr/emission-les-pieds-sur-terre-plongee-dans-la-piscine-de-l-ecole-42-2013-10-24) : plongée dans la piscine de l'école 42, par Émilie Chaudet et Séverine Cassar. 
+
 
 ## Sites internet
 
@@ -162,6 +174,7 @@ c'est-à-dire respectant la charte suivante.
 * [Coursera](www.coursera.org) : plate-forme de MOOC
 * [eDX](www.edx.org) : idem
 * [udacity](www.udacity.org) : idem
+* [Flipped mastery learning](http://www.flippedmath.com/) : auto-apprentissage inversé des maths (vidéos faites pour être regardées chez eux par des élèves qui discutent ensuite ce qu'ils ont compris avec des profs lors des heures de cours, selon le principe de l'école inversée).
 
 ### Commerciaux
 
