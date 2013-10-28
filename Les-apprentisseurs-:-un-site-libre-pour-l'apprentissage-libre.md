@@ -51,7 +51,7 @@ La colonne de gauche permet de filtrer les résultats.
 
 ## Page d'une plate-forme
 
-![zoning de la page d'une plate-forme](http://farm6.staticflickr.com/5529/10429201166_eba497028d.jpg)
+![zoning de la page d'une plate-forme](http://farm4.staticflickr.com/3715/10538547316_0ce50865bf.jpg)
 
 ## Page d'un parcours
 
