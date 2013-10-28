@@ -59,9 +59,13 @@ La colonne de gauche permet de filtrer les résultats.
 
 ## Page d'une initiative
 
-## Page d'une source texte
+## Page d'une source textuelle
 
-## Page d'une source image
+![zoning de la page d'une source images](http://farm4.staticflickr.com/3775/10539708066_896d6bf162.jpg)
+
+## Page d'une source images
+
+![zoning de la page d'une source images](http://farm8.staticflickr.com/7330/10539712375_1c27df8bae.jpg)
 
 ## Page d'une source vidéo
 
