@@ -59,6 +59,8 @@ La colonne de gauche permet de filtrer les résultats.
 
 ## Page d'une initiative
 
+![zoning de la page d'une initiative](http://farm6.staticflickr.com/5474/10539745875_5d33c392c4.jpg)
+
 ## Page d'une source textuelle
 
 ![zoning de la page d'une source images](http://farm4.staticflickr.com/3775/10539708066_896d6bf162.jpg)
