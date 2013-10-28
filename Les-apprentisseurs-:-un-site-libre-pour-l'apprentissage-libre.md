@@ -47,13 +47,15 @@ La page de résultats présente les entrées correspondant à la recherche effec
 en utilisant un code couleur pour distinguer les plates-formes, les parcours et les sources.
 La colonne de gauche permet de filtrer les résultats.
 
-![zoning de la page de résultats](http://farm6.staticflickr.com/5479/10422008805_d2966d9132.jpg)
+![zoning de la page de résultats](http://farm8.staticflickr.com/7437/10538541225_39fbc5ca66.jpg)
 
 ## Page d'une plate-forme
 
-![zoning de la page d'une entrée](http://farm6.staticflickr.com/5529/10429201166_eba497028d.jpg)
+![zoning de la page d'une plate-forme](http://farm6.staticflickr.com/5529/10429201166_eba497028d.jpg)
 
 ## Page d'un parcours
+
+![zoning de la page d'un parcours](http://farm6.staticflickr.com/5537/10538581374_4572e1ea9a.jpg)
 
 ## Page d'une initiative
 
@@ -64,6 +66,8 @@ La colonne de gauche permet de filtrer les résultats.
 ## Page d'une source vidéo
 
 ## Page d'une source humaine
+
+![zoning de la page d'une source humaine](http://farm3.staticflickr.com/2884/10538543195_946d38e83a.jpg)
 
 # Les annotations
 
