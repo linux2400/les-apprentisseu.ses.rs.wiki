@@ -23,7 +23,7 @@ Devenons tous des apprentisseurs.
 * Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être appris_es.
 Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpture en bronze, ou, bien sûr, d'une personne humaine.
 * Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre.
-* Un **parcours** est une facon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment...
+* Un **parcours** est une façon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment...
 * Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques.
 * Une **initiative** est l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage.
 
@@ -47,7 +47,7 @@ L'association "La Ménagerie", plate-forme du théâtre francophone à Berlin,
 propose de nombreux ateliers de théâtre francophone et franco-allemand, organise des évènements (représentations, rencontres, lectures...), et produit du contenu issu de sa réflexion et de ses activités propres (textes, vidéos, images) qu'elle aimerait diffuser largement.
 Elle possède déjà un [site web](http://www.lamenagerie.org), qu'elle a développé en interne, ainsi qu'un certain nombre d'outils techniques (base de données des membres, mailing list, outils de communication divers,...).
 
-Une fois positionnées comme plate-forme sur "Les apprentisseurs", elle pourra
+Une fois positionnée comme plate-forme sur "Les apprentisseurs", elle pourra:
 * créer un espace où les différents parcours pédagogiques qu'elle propose auront leur place,
 * diffuser largement des contenus non commerciaux (textes, vidéos...),
 * enrichir son enseignement par ces mêmes contenus,
@@ -68,16 +68,16 @@ Il s'agit là bien entendu d'activités d'apprentissage, bien qu'il n'y ait pas 
 En plus des avantages qui sont les mêmes que pour une association éducative vus plus haut, Vélorution bénéficiera plein pot de la structure horizontale du site, sous forme de wiki, qui permettra à tous les membres du collectif de modifier les informations de n'importe quel ordinateur connecté à internet. 
 Les membres pourront ainsi partager plus facilement leurs expériences d'apprentissage, et le grand réseau de partage qu'est déjà l'association sera renforcé.
 
-Parmi les milliers de manuels et vidéos concernant la réparation de vélos qui sont disponibles en ligne, un certain nombre pourra être sélectionné, annoté par les membres, en tenant compte des spécificités de l'atelier vélorution (outils disponibles,...) ce qui les rendra beaucoup plus utiles.
+Parmi les milliers de manuels et vidéos concernant la réparation de vélos qui sont disponibles en ligne, un certain nombre pourra être sélectionné, annoté par les membres, en tenant compte des spécificités de l'atelier Vélorution (outils disponibles,...) ce qui les rendra beaucoup plus utiles.
 
 ## Le passionné
 
-Jean-Claude Trinh de Rocamadour est passionné par l'histoire du peuple et de la langue Yoruba, mais a du mal à trouver un public intérressé pour en discuter avec lui. Il n'a pas d'expérience dans l'enseignement et ne s'imagine même pas entrer dans le monde universitaire universitaire (à son âge!). Grâce aux conseils techniques de plusieurs personnes de son entourage, il a déjà pu contribuer à plusieurs pages Wikipédia sur le sujet : [Yoruba (peuple)](http://fr.wikipedia.org/wiki/Yoruba_%28peuple%29), [Yoruba (langue)](http://fr.wikipedia.org/wiki/Yoruba_%28langue%29), [Langues du Nigeria](http://fr.wikipedia.org/wiki/Langues_du_Nigeria), ...
+Jean-Claude Trinh de Rocamadour est passionné par l'histoire du peuple et de la langue Yoruba, mais a du mal à trouver un public intéressé pour en discuter avec lui. Il n'a pas d'expérience dans l'enseignement et ne s'imagine même pas entrer dans le monde universitaire (à son âge!). Grâce aux conseils techniques de plusieurs personnes de son entourage, il a déjà pu contribuer à plusieurs pages Wikipédia sur le sujet : [Yoruba (peuple)](http://fr.wikipedia.org/wiki/Yoruba_%28peuple%29), [Yoruba (langue)](http://fr.wikipedia.org/wiki/Yoruba_%28langue%29), [Langues du Nigeria](http://fr.wikipedia.org/wiki/Langues_du_Nigeria), ...
 
 En créant un parcours sur "Les apprentisseurs", il pourrait 
 * organiser ces pages Wikipédia existantes à sa sauce, en conseillant les personnes qui découvrent le sujet sur un ordre de lecture, 
 * ajouter des liens ou des annotations plus personnelles, sans se sentir limité par l'exigence d'objectivité de Wikipédia,
-* évoluer vers d'autres médias, par exemple des vidéos, pour présenter le sujet de facon plus conviviale,
+* évoluer vers d'autres médias, par exemple des vidéos, pour présenter le sujet de façon plus conviviale,
 * rencontrer d'autres personnes intérressées par le sujet dans sa région, et pourquoi pas prendre des initiatives communes.
 
 # Les annotations
@@ -94,24 +94,23 @@ Et pourquoi se limiter à des annotations textuelles?
 Un texte pourrait aussi être annoté par une vidéo, par une image, par un son.
 
 Et même: quand une personne lit un texte devant nous, le texte n'est plus seulement un texte.
-Il y a des intentions, des accents, bref une facon de transmettre le contenu du texte.
+Il y a des intentions, des accents, bref une façon de transmettre le contenu du texte.
 On peut donc dire aussi que la personne annote le texte pour nous en temps réel!
 
 ## Pour les documents audiovisuels
 
 L'annotation de vidéos par du texte où des liens est proposée par [YouTube](http://www.youtube.com/t/annotations_about) depuis peu,
-de même que l'annotation de contenu audio par du texte par [SoundCloud](http://www.youtube.com/watch?v=SmvJqO5MoT8).
-L'annotation d'images par du texte est pratiquée quasiment depuis l'invention des arts graphiques, est devenue un élément incontournable des réseaux sociaux type Facebook.
-Et bien sûr, encore une fois, rien ne vaut l'annotation par une ou plusieurs humains, qui savent donner vie aux image avec leurs corps ou avec leurs voix.
+de même que l'annotation de contenu audio par du texte l'est sur [SoundCloud](http://www.youtube.com/watch?v=SmvJqO5MoT8).
+L'annotation d'images par du texte, pratiquée quasiment depuis l'invention des arts graphiques, est devenue un élément incontournable des réseaux sociaux type Facebook.
+Et bien sûr, encore une fois, rien ne vaut l'annotation par unE ou plusieurs humainEs, qui savent donner vie aux images avec leurs corps ou avec leurs voix (imaginez une visite guidée au musée du Louvre).
 
 ## Pour les personnes
 
 Les personnes peuvent annoter des contenus multimédias, c'est maintenant clair.
-Mais alors, qu'est-ce qu'annoter une personne, si ce n'est pas la noter, l'évaluer?
-Rappelez vous les gribouillis dans la marge: ils attirent l'attention sur certains points importants, ils expriment des enthousiasmes, des désaccords, bref ils répondent à la question "Qu'est-ce que ce texte a à nous apprendre?".
-Eh bien, pour les personnes, bah c'est pareil.
-
-
+Mais alors, que peut-on vouloir dire par "annoter une personne" ?
+Ici, il ne saurait être question de la "noter", puisqu'on sait que cela n'aide en rien à l'apprentissage.
+Mais rappelez vous les gribouillis dans la marge d'un texte: ils attirent l'attention sur certains points importants, ils expriment des enthousiasmes, des désaccords, bref ils répondent à la question "Qu'est-ce que ce texte a à nous apprendre?".
+Eh bah, pour les personnes, c'est pareil. Les annotations seront de très courts textes (un peu comme les commentaires sur Couchsurfing), des images ou des sons, qui apporteront un éclairage sur la personne du point de vue d'un certain apprentissage.
 
 # Organisation du site
 
@@ -119,9 +118,9 @@ Le site se présente avant tout comme un répertoire de sources annotées, de pa
 Ce répertoire est accessible sous forme de wiki, toutes les entrées étant créables et modifiables à tout moment par les utilisateurs eux-mêmes.
 La distinction entre *sources*, *parcours* et *plates-formes* est soulignée par un code couleur repris sur toutes les pages du site (le choix des couleurs n'a pas encore été fait).
 
-Pour chaque type de source, un visionneur adapté à la présence d'annotations sera proposé. Les données seront autant que possible stockées sur des sites extérieurs, et seules les annotations seront ajoutées à la volée lors du visionnage. L'interface devra aussi permettre la modification et l'ajout d'annotations.
+Pour chaque type de source, une application de visionnage, adaptée à la présence d'annotations, sera proposée sur le site. Les données de la source seront autant que possible stockées sur des sites extérieurs, et seules les annotations seront stockées sur notre serveur et ajoutées à la volée lors du visionnage. L'interface devra aussi permettre la modification et l'ajout d'annotations.
 
-Les parcours et les plates-formes seront représentées par des espaces organisés comme des bureaux virtuels, où pourront être disposées des applets, chacune répondant à une fonction bien précise : agenda, forum, source... Pour représenter au mieux le parcours ou la plate-forme, les applets pourront être déplacées sur le bureau virtuel et leurs relations pourront être indiquées grâce à des connecteurs graphiques (lignes, flèches...).
+Les parcours et les plates-formes seront représentées par des espaces organisés comme des bureaux virtuels, où pourront être disposées des applettes, chacune répondant à une fonction bien précise : agenda, forum, source... Pour représenter au mieux le parcours ou la plate-forme, les applettes pourront être déplacées sur le bureau virtuel et leurs relations pourront être indiquées grâce à des connecteurs graphiques (lignes, flèches...).
 
 ## La page d'accueil
 
