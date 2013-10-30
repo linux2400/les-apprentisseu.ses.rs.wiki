@@ -27,6 +27,53 @@ Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpt
 * Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques.
 * Une **initiative** est l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage.
 
+# Quelques stéréotypes d'utilisatrices_eurs
+
+## Le cours particulier à but lucratif
+
+Lucile Pujot de Caen, sait jouer de la guitare et aimerait gagner un peu d'argent en transmettant son savoir-faire et son art.
+Elle ne possède pas de site web, et communique pour le moment par bouche à oreilles, petites annonces papier, et facebook.
+Elle, ou un de ses fans, pourra créer un *parcours* sur "Les apprentisseurs" qui non seulement donnera accès à toutes les informations permettant de la joindre, augmentant ainsi de beaucoup sa visibilité, mais permettra aussi, dans un second temps, de:
+* consulter les annotations des apprenants afin d'adapter au mieux le contenu des cours,
+* tisser des liens sociaux entre les personnes ayant suivi son enseignement,
+* pointer vers des contenus éducatifs liés (partitions, méthodes),
+* créer des contacts avec d'autres enseignants afin de monter, pourquoi pas, une plate-forme,
+* mieux organiser l'enseignement grâce aux applications agenda, forum, etc,
+* exploiter les outils numériques pour explorer de nouvelles voies d'enseignement (vidéoconférence par exemple)
+
+## L'association locale à mission éducative
+
+L'association "La Ménagerie", plate-forme du théâtre francophone à Berlin,
+propose de nombreux ateliers de théâtre francophone et franco-allemand, organise des évènements (représentations, rencontres, lectures...), et produit du contenu issu de sa réflexion et de ses activités propres (textes, vidéos, images) qu'elle aimerait diffuser largement.
+Elle possède déjà un [site web](http://www.lamenagerie.org), qu'elle a développé en interne, ainsi qu'un certain nombre d'outils techniques (base de données des membres, mailing list, outils de communication divers,...).
+
+Une fois positionnées comme plate-forme sur "Les apprentisseurs", elle pourra
+* créer un espace où les différents parcours pédagogiques qu'elle propose auront leur place,
+* diffuser largement des contenus non commerciaux (textes, vidéos...),
+* enrichir son enseignement par ces mêmes contenus,
+* renforcer les liens entre ses membres en utilisant les applications forum, mailing list, etc,
+* renforcer également les interfaces entre les différents parcours disponibles, et peut-être inciter à l'apparition de nouveaux parcours,
+* attirer de nouveaux membres, qu'ils soient enseignants, apprenants, ou les deux,
+* garder facilement la trace de ses activitées passées.
+
+En tant qu'individus, les membres ou plus largement le public de l'association bénéficiera aussi
+* d'une trace publique de leur engagement avec l'association,
+* d'un nouvel espace d'expression libre et libérateur.
+
+## L'apprentissage mutuel
+
+Vélorution, collectif luttant pour les modes de transport non polluants, organise des activités d'auto-construction et d'auto-réparation de vélos.
+Il s'agit là bien entendu d'activités d'apprentissage, bien qu'il n'y ait pas à proprement parler d'enseignant!
+
+En plus des avantages qui sont les mêmes que pour une association éducative vus plus haut, Vélorution bénéficiera plein pot de la structure horizontale du site, sous forme de wiki, qui permettra à tous les membres du collectif de modifier les informations de n'importe quel ordinateur connecté à internet. 
+Les membres pourront ainsi partager plus facilement leurs expériences d'apprentissage, et le grand réseau de partage qu'est déjà l'association sera renforcé.
+
+Parmi les milliers de manuels et vidéos concernant la réparation de vélos qui sont disponibles en ligne, un certain nombre pourra être sélectionné, annoté par les membres, en tenant compte des spécificités de l'atelier vélorution (outils disponibles,...) ce qui les rendra beaucoup plus utiles.
+
+## Le passionné
+
+Jean-Claude Pouy de Saint-Cirq-Lapopie est passionné par l'histoire du peuple Yoruba, mais a du mal à trouver un public intérressé pour en discuter avec lui. Il n'a pas d'expérience dans l'enseignement et ne s'imagine même pas entamer des études universitaires (à son âge!). Grâce aux conseils de plusieurs personnes de son entourage, il a déjà pu contribuer à la [page Wikipédia](http://fr.wikipedia.org/wiki/Yoruba_%28peuple%29)
+
 # Organisation du site
 
 Le site se présente avant tout comme un répertoire de sources annotées, de parcours et de plates-formes, dans lequel les utilisateurs font des recherches pour avoir accès aux apprentissages souhaités.
@@ -39,17 +86,27 @@ Les parcours et les plates-formes seront représentées par des espaces organis�
 
 ## La page d'accueil
 
-![zoning de la page d'accueil](http://farm6.staticflickr.com/5528/10423005174_58bb2667da.jpg)
+La page d'accueil doit avant-tout permettre d'effectuer rapidement une recherche.
+D'autres fonctions sont envisageables:
+* suggestions d'apprentissage (nouveautés...) ,
+* blog, actualités du site,
+* edito, ...
+
+![zoning de la page d'accueil](http://farm3.staticflickr.com/2812/10570804914_af84dc167b.jpg)
 
 ## Résultats d'une recherche
 
 La page de résultats présente les entrées correspondant à la recherche effectuée,
 en utilisant un code couleur pour distinguer les plates-formes, les parcours et les sources.
 La colonne de gauche permet de filtrer les résultats.
+Il faudra pas mal de boulot pour le filte temporel qui est essentiel pour les gens dont l'emploi du temps est bien rempli. Je pense à un système de type doodle, où l'utilisateur indique ses disponibilités jour par jour, heure par heure, et où seuls les résultats comportant des initiatives compatibles sont ensuite affichés. Pour les utilisateurs inscrits, il y aura un système de sauvegarde de ce doodle pour qu'on n'ait pas à le ressaisir à chaque recherche.
 
 ![zoning de la page de résultats](http://farm8.staticflickr.com/7437/10538541225_39fbc5ca66.jpg)
 
 ## Page d'une plate-forme
+
+La colonne de gauche se présente comme une entrée d'annuaire amélioriée, rassemblant les informations factuelles sur la plate-forme.
+La partie de droite correspond à l'espace virtuel de la plate-forme sur "Les apprentisseurs", et permet de pointer vers les différents contenus associés, comme des parcours, des forums, des médias divers...
 
 ![zoning de la page d'une plate-forme](http://farm6.staticflickr.com/5538/10538643575_d57a3bd2c7.jpg)
 
@@ -59,7 +116,7 @@ La colonne de gauche permet de filtrer les résultats.
 
 ## Page d'une initiative
 
-![zoning de la page d'une initiative](http://farm6.staticflickr.com/5474/10539745875_5d33c392c4.jpg)
+![zoning de la page d'une initiative](http://farm3.staticflickr.com/2856/10570734285_516231951f.jpg)
 
 ## Page d'une source textuelle
 
@@ -67,9 +124,11 @@ La colonne de gauche permet de filtrer les résultats.
 
 ## Page d'une source images
 
-![zoning de la page d'une source images](http://farm8.staticflickr.com/7330/10539712375_1c27df8bae.jpg)
+![zoning de la page d'une source images](http://farm4.staticflickr.com/3673/10570733495_359583c930.jpg)
 
 ## Page d'une source vidéo
+
+![zoning de la page d'une source vidéo](http://farm3.staticflickr.com/2822/10571011393_5d0bcd4234.jpg)
 
 ## Page d'une source humaine
 
@@ -106,48 +165,6 @@ Mais alors, qu'est-ce qu'annoter une personne, si ce n'est pas la noter, l'éval
 Rappelez vous les gribouillis dans la marge: ils attirent l'attention sur certains points importants, ils expriment des enthousiasmes, des désaccords, bref ils répondent à la question "Qu'est-ce que ce texte a à nous apprendre?".
 Eh bien, pour les personnes, bah c'est pareil.
 
-# Quelques stéréotypes d'utilisation
-
-## Le cours particulier à but lucratif
-
-Lucile Pujot de Caen, sait jouer de la guitare et aimerait gagner un peu d'argent en transmettant son savoir-faire et son art.
-Elle ne possède pas de site web, et communique par bouche à oreilles, petites annonces papier, et facebook.
-Elle, ou un de ses fans, pourra créer un parcours sur "Les apprentisseurs" qui non seulement donnera accès à toutes les informations permettant de la joindre, augmentant ainsi de beaucoup sa visibilité, mais permettra aussi, dans un second temps, de:
-* consulter les annotations des apprenants afin d'adapter au mieux le contenu des cours,
-* tisser des liens sociaux entre les personnes ayant suivi son enseignement,
-* pointer vers des contenus éducatifs liés (partitions, méthodes),
-* créer des contacts avec d'autres enseignants afin de monter, pourquoi pas, un collectif,
-* mieux organiser l'enseignement grâce aux applications agenda, forum, etc,
-* exploiter les outils numériques pour explorer de nouvelles voies d'enseignement (vidéoconférence par exemple)
-
-## L'association locale à mission éducative
-
-L'association "La Ménagerie", plate-forme du théâtre francophone à Berlin,
-propose de nombreux ateliers de théâtre francophone et franco-allemand, organise des évènements (représentations, rencontres, lectures...), et produit du contenu issu de sa réflexion et de ses activités propres (textes, vidéos, images) qu'elle aimerait diffuser largement.
-Elle possède déjà un [site web](http://www.lamenagerie.org), qu'elle a développé en interne, ainsi qu'un certain nombre d'outils techniques (base de données des membres, mailing list, outils de communication divers,...).
-
-Une fois positionnées comme plate-forme sur "Les apprentisseurs", elle pourra
-* créer un espace où les différents parcours pédagogiques qu'elle propose auront leur place,
-* diffuser largement des contenus non commerciaux (textes, vidéos...),
-* enrichir son enseignement par ces mêmes contenus,
-* renforcer les liens entre ses membres en utilisant les applications forum, mailing list, etc,
-* renforcer également les interfaces entre les différents parcours disponibles, et peut-être inciter à l'apparition de nouveaux parcours,
-* attirer de nouveaux membres, qu'ils soient enseignants, apprenants, ou les deux,
-* garder facilement la trace de ses activitées passées.
-
-En tant qu'individus, les membres ou plus largement le public de l'association bénéficiera aussi
-* d'une trace publique de leur engagement avec l'association,
-* d'un nouvel espace d'expression libre et libérateur.
-
-## L'apprentissage mutuel
-
-Vélorution, collectif luttant pour les modes de transport non polluants, organise des activités d'auto-construction et d'auto-réparation de vélos.
-Il s'agit là bien entendu d'activités d'apprentissage, bien qu'il n'y ait pas à proprement parler d'enseignant!
-
-En plus des avantages qui sont les mêmes que pour une association éducative vus plus haut, Vélorution bénéficiera plein pot de la structure horizontale du site, sous forme de wiki, qui permettra à tous les membres du collectif de modifier les informations de n'importe quel ordinateur connecté à internet. 
-Les membres pourront ainsi partager plus facilement leurs expériences d'apprentissage, et le grand réseau de partage qu'est déjà l'association sera renforcé.
-
-Parmi les milliers de manuels et vidéos concernant la réparation de vélos qui sont disponibles en ligne, un certain nombre pourra être sélectionné, annoté par les membres, en tenant compte des spécificités de l'atelier vélorution (outils disponibles,...) ce qui les rendra beaucoup plus utiles.
 
 # Charte
 
