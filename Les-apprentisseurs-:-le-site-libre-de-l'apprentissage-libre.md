@@ -219,7 +219,8 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/doc-72.pdf) de *Peuple et culture*
 * *Histoire des bourses du travail*, Fernand Pelloutier (1901) [gallica](http://gallica.bnf.fr/ark:/12148/bpt6k23555r/)
 * [*Rabindranath Tagore on Education*](http://infed.org/mobi/rabindranath-tagore-on-education/) : sur Tagore et l'école de Santiniketan,
-
+* [*Programme et Manifeste du Bauhaus*](http://www.dnk.de/_uploads/media/186_1919_Bauhaus.pdf) (en allemand), et la [traduction francaise](http://www.arkitekturbo.arq.br/bauhaus_manifesto_fra.html) du manifeste.
+ 
 ### Techniques d'apprentissage
 
 * [Turning education upside down](http://opinionator.blogs.nytimes.com/2013/10/09/turning-education-upside-down/?_r=2), Tina Rosenberg, post du 9.10.2013
@@ -238,7 +239,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 ## Vidéo
 
 * La [conférence gesticulée](http://www.scoplepave.org/l-education-populaire-monsieur-ils-n-en-ont-pas) de Franck Lepage sur l'éducation populaire.
-
+* [Chomsky/Gardner/Chiesa](http://www.youtube.com/watch?v=2Ll6M0cXV54) sur Paulo Freire.
 ## Sites internet
 
 ### Horizontaux
