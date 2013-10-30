@@ -2,7 +2,7 @@
 
 ## Introduction
 
-L'idée de départ est de créer un site internet qui répertorie les opportunités d'apprentissage libre et en facilite l'accès à tous_tes, et donc encourage aussi les initiatives dans ce domaine, afin de recréer du lien social, du plaisir d'apprendre, de la puissance d'agir. Il s'inscrit donc dans une démarche d'éducation populaire. Puisque le peuple doit faire sa propre éducation, le site sera un "wiki", c'est à dire que toutes les pages en seront modififiable à tout moment par tous_tes ses utilisateur_rices.
+L'idée de départ est de créer un site internet qui répertorie les opportunités d'apprentissage libre et en facilite l'accès à tous_tes, et donc, on l'espère, encourage les nouvelles initiatives dans ce domaine, afin de recréer du lien social, du plaisir d'apprendre, de la puissance d'agir. Il s'inscrit donc dans une démarche d'éducation populaire. Puisque le peuple doit faire sa propre éducation, le site sera un "wiki", c'est à dire que toutes les pages en seront modififiable à tout moment par tous_tes ses utilisateur_rices.
 
 Pour bien insister sur l'aspect horizontal, je préfére le mot "apprentissage" au mot "éducation". En effet, tandis que l'étymologie du second insinue qu'un guide tire les personnes hors de leur ignorance première (intention fort noble au demeurant), le premier laisse toute sa place à la volonté de sujets qui s'approprient la connaissance en allant la chercher là où elle se trouve, et ce de leur propre manière.
 
