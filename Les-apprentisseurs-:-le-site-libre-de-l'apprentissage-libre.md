@@ -72,7 +72,13 @@ Parmi les milliers de manuels et vidéos concernant la réparation de vélos qui
 
 ## Le passionné
 
-Jean-Claude Pouy de Saint-Cirq-Lapopie est passionné par l'histoire du peuple Yoruba, mais a du mal à trouver un public intérressé pour en discuter avec lui. Il n'a pas d'expérience dans l'enseignement et ne s'imagine même pas entamer des études universitaires (à son âge!). Grâce aux conseils de plusieurs personnes de son entourage, il a déjà pu contribuer à la [page Wikipédia](http://fr.wikipedia.org/wiki/Yoruba_%28peuple%29)
+Jean-Claude Pouy de Rocamadour est passionné par l'histoire du peuple et de la langue Yoruba, mais a du mal à trouver un public intérressé pour en discuter avec lui. Il n'a pas d'expérience dans l'enseignement et ne s'imagine même pas entrer dans le monde universitaire universitaire (à son âge!). Grâce aux conseils techniques de plusieurs personnes de son entourage, il a déjà pu contribuer à plusieurs pages Wikipédia sur le sujet : [Yoruba (peuple)](http://fr.wikipedia.org/wiki/Yoruba_%28peuple%29), [Yoruba (langue)](http://fr.wikipedia.org/wiki/Yoruba_%28langue%29), [Langues du Nigeria](http://fr.wikipedia.org/wiki/Langues_du_Nigeria), ...
+
+En créant un parcours sur "Les apprentisseurs", il pourrait 
+* organiser ces pages Wikipédia existantes à sa sauce, en conseillant les personnes qui découvrent le sujet sur un ordre de lecture, 
+* ajouter des liens ou des annotations plus personnelles, sans se sentir limité par l'exigence d'objectivité de Wikipédia,
+* évoluer vers d'autres médias, par exemple des vidéos, pour présenter le sujet de facon plus conviviale,
+* rencontrer d'autres personnes intérressées par le sujet dans sa région, et pourquoi pas prendre des initiatives communes.
 
 # Organisation du site
 
