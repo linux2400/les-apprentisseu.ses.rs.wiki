@@ -197,11 +197,11 @@ En gros, l'idée de ces annotations serait d'évoluer vers un système qui rempl
 
 # Charte
 
-La plate-forme vise à développer les apprentissages libres,
-c'est-à-dire respectant la charte suivante.
+La plate-forme vise à développer l'apprentissage libre,
+c'est-à-dire, selon nous, qui respectent la charte suivante:
 
-1. L'apprentissage peut-être interrompu à tout moment selon la volonté des personnes impliquées et sans préjudice aucun.
-2. La relation d'apprentissage ne comporte aucun élément de domination non choisie, qu'elle soit liée au genre, à l'origine, à la nationalité, à la religion, ou autre.
+1. L'apprentissage peut-être interrompu à tout moment suivant la volonté des personnes impliquées et sans préjudice aucun.
+2. Les relation interpersonnelles créées dans le cadre de l'apprentissage ne comportent aucun élément de domination non choisie, qu'elle soit liée au genre, à l'origine, à la nationalité, à la religion, ou autre.
 3. L'apprentissage ne contribue à justifier ou à mettre en place aucune relation de domination future, et en particulier n'a pas vocation à juger ou à classer les personnes.
 4. Les contenus immatériels de tous types produits dans le cadre de l'apprentissage sont en accès ouvert à tous et ne peuvent être utilisés à des fins marchandes.
 5. Les informations tenant à la vie privée des personnes impliquées ne sont pas divulguées contre leur gré.
