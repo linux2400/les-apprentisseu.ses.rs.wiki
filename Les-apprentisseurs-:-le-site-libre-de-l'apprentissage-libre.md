@@ -1,14 +1,29 @@
-# Note d'intention
+# Présentation du projet
 
-Il y a les envies d'apprendre.
+## Introduction
 
-Il y a les idées, les savoirs, les désirs, les arts.
+L'idée est donc de créer un site internet qui répertorie les possiblités d'apprentissage libre et en facilite l'accès à tous_tes, et donc encourage aussi les initiatives dans ce domaine, afin de recréer du lien social, du plaisir d'apprendre, de la puissance d'agir. Il s'inscrit donc dans une démarche d'éducation populaire. Puisque le peuple doit faire sa propre éducation, le site sera un "wiki", c'est à dire que toutes les pages en seront modififiable à tout moment par tous_tes ses utilisateur_rices.
 
-Développons l'apprentissage à tous les niveaux.
+Pour bien insister sur l'aspect horizontal, je préfére le mot "apprentissage" au mot "éducation". En effet, tandis que l'étymologie du second insinue qu'un guide tire les personnes hors de leur ignorance première (intention fort noble au demeurant), le premier laisse toute sa place à la volonté de sujets qui s'approprient la connaissance en allant la chercher là où elle se trouve, et ce de leur propre manière.
 
-Devenons tous des apprentisseurs.
+Pour enfoncer ce clou encore un peu plus, je propose de désigner les personnes qui se lancent dans cette entreprise par le néologisme "apprentisseur" : ils apprennent et en même temps ils tissent des liens. On pourrait même dire "apprenforgeurs", puisqu'ils forgent aussi leurs armes, et pourquoi pas "apprenkiffeurs", puisqu'ils kiffent bien!
 
-# Résumé du projet
+Bref:
+Il y a des envies d'apprendre. /
+Il y a des idées, des savoirs, des désirs, des arts. /
+Développons l'apprentissage à tous les niveaux. /
+Devenons tous des apprentisseurs!
+
+## Concepts clés
+
+* Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être appris_es.
+Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpture en bronze, ou, bien sûr, d'une personne humaine.
+* Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre.
+* Un **parcours** est une façon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment...
+* Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques.
+* Une **initiative** est l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage.
+
+## Étapes clés
 
 1. Conception d'une plate-forme internet dédiée à l'apprentissage libre et rédaction d'une charte associée,
 2. Retours de personnes intérressées, appel à participation
@@ -17,15 +32,6 @@ Devenons tous des apprentisseurs.
 5. Développement d'une version publique
 6. Montage d'une structure de financement légère type fondation ou association
 7. Déploiement public 
-
-# Concepts clés
-
-* Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être appris_es.
-Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpture en bronze, ou, bien sûr, d'une personne humaine.
-* Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre.
-* Un **parcours** est une façon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment...
-* Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques.
-* Une **initiative** est l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage.
 
 # Quelques stéréotypes d'utilisatrices_eurs
 
@@ -137,7 +143,7 @@ D'autres fonctions sont envisageables:
 La page de résultats présente les entrées correspondant à la recherche effectuée,
 en utilisant un code couleur pour distinguer les plates-formes, les parcours et les sources.
 La colonne de gauche permet de filtrer les résultats.
-Il faudra pas mal de boulot pour le filte temporel qui est essentiel pour les gens dont l'emploi du temps est bien rempli. Je pense à un système de type doodle, où l'utilisateur indique ses disponibilités jour par jour, heure par heure, et où seuls les résultats comportant des initiatives compatibles sont ensuite affichés. Pour les utilisateurs inscrits, il y aura un système de sauvegarde de ce doodle pour qu'on n'ait pas à le ressaisir à chaque recherche.
+Il faudra bien soigner le filtre temporel qui est essentiel pour les gens dont l'emploi du temps est bien rempli. Je pense à un système de type Doodle, où l'utilisateur indiquera ses disponibilités jour par jour, heure par heure, et où seuls les résultats comportant des initiatives compatibles sont ensuite affichés. Pour les utilisateurs inscrits, il y aura un système de sauvegarde de ce Doodle pour qu'on n'ait pas à le ressaisir à chaque recherche.
 
 ![zoning de la page de résultats](http://farm8.staticflickr.com/7437/10538541225_39fbc5ca66.jpg)
 
@@ -156,7 +162,7 @@ L'idée serait d'organiser l'espace numérique d'un parcours sous forme de rése
 
 ## Page d'une initiative
 
-L'accès à la page d'une initiative pourrait éventuellement être retreint aux participantEs, c'est une question à débattre...
+L'accès à la page d'une initiative pourrait éventuellement être retreint à ses participantEs, c'est une question à débattre...
 
 ![zoning de la page d'une initiative](http://farm3.staticflickr.com/2856/10570734285_516231951f.jpg)
 
@@ -164,7 +170,7 @@ L'accès à la page d'une initiative pourrait éventuellement être retreint aux
 
 Le texte au format HTML est affiché au centre et les annotations dans les marges.
 Suivant les possibilités techniques, on pourra aussi ajouter des surlignages, souslignages, etc.
-A priori en utilisant PDF.js on pourra aussi visualiser des documents PDF de cette  facon.
+A priori en utilisant PDF.js on pourra aussi visualiser des documents PDF de cette façon.
 
 ![zoning de la page d'une source images](http://farm4.staticflickr.com/3775/10539708066_896d6bf162.jpg)
 
@@ -190,7 +196,7 @@ Pour le moment je pense aux fonctions suivantes:
 
 Ces annotations ne sont pas là pour permettre à de soit-disant autorités de juger les personnes,
 mais bien pour répondre aux questions "Comment mieux apprendre de ces personnes?" et "Qu'ai-je appris de cette personnne?".
-En gros, l'idée de ces annotations serait d'évoluer vers un système qui remplace la 'notation' et donc les diplômes. Tout ca est à réfléchir.
+En gros, l'idée de ces annotations serait d'évoluer vers un système qui remplace la 'notation' et donc les diplômes. Tout cela est à réfléchir.
 
 ![zoning de la page d'une source humaine](http://farm3.staticflickr.com/2884/10538543195_946d38e83a.jpg)
 
