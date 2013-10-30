@@ -184,10 +184,10 @@ Au moment de la création d'une annotation, on spécifie un intervalle de temps 
 ## Page d'une source humaine
 
 Les fonctions de ce type de page ne sont pas encore définies très précisément.
+Il ne faut pas non plus que le site se facebookise.
 Pour le moment je pense aux fonctions suivantes:
 * contacter la personne
 * ajouter des annotations
-Il ne faut pas non plus que le site se facebookise.
 
 Ces annotations ne sont pas là pour permettre à de soit-disant autorités de juger les personnes,
 mais bien pour répondre aux questions "Comment mieux apprendre de ces personnes?" et "Qu'ai-je appris de cette personnne?".
