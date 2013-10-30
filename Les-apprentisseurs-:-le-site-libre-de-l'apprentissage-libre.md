@@ -218,6 +218,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975)
 * [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/doc-72.pdf) de *Peuple et culture*
 * *Histoire des bourses du travail*, Fernand Pelloutier (1901) [gallica](http://gallica.bnf.fr/ark:/12148/bpt6k23555r/)
+* [*Rabindranath Tagore on Education*](http://infed.org/mobi/rabindranath-tagore-on-education/) : sur Tagore et l'école de Santiniketan,
 
 ### Techniques d'apprentissage
 
@@ -226,12 +227,17 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Learning for mastery](http://programs.honolulu.hawaii.edu/intranet/sites/programs.honolulu.hawaii.edu.intranet/files/upstf-student-success-bloom-1968.pdf), Benjamin Bloom, UCLA CSEIP (1968)
 * *Free to learn*, Peter Gray (2013) (voir aussi son article [School is a prison — and damaging our kids ](http://www.salon.com/2013/08/26/school_is_a_prison_and_damaging_our_kids/))
 * *Le maître ignorant*, Jacques Rancière (1987)
+* [*Pedagogy of the oppressed*](http://www.users.humboldt.edu/jwpowell/edreformFriere_pedagogy.pdf), Paulo Freire (1968)
 
 ## Radio
 
 * [Les pieds sur terre du 24.10.2013](http://www.franceculture.fr/emission-les-pieds-sur-terre-plongee-dans-la-piscine-de-l-ecole-42-2013-10-24) : plongée dans la piscine de l'école 42, par Émilie Chaudet et Séverine Cassar. 
 * [La fabrique de l'histoire du 11.06.2012](http://www.franceculture.fr/player/reecouter?play=4641212) : utilisation de la télévision par l'éducation nationale...
 * [La fabrique de l'histoire du 08.01.2013](http://www.franceculture.fr/player/reecouter?play=4560319) : histoire de Célestin Freinet.
+
+## Vidéo
+
+* La [conférence gesticulée](http://www.scoplepave.org/l-education-populaire-monsieur-ils-n-en-ont-pas) de Franck Lepage sur l'éducation populaire.
 
 ## Sites internet
 
@@ -271,3 +277,4 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Open Knowledge Foundation](okfn.org)
 * [Peuple et culture](http://www.peuple-et-culture.org/)
 * [Alternative to school](http://alternativestoschool.com/)
+* [Freire Institute](http://www.freire.org/)
