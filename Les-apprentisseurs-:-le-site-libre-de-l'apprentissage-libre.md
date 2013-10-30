@@ -214,7 +214,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 
 * [Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
 * [Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
-* *La production de l'idéologie doninante*, Pierre Bourdieu et Luc Boltanski, Raisons d'agir (2009)
+* *La production de l'idéologie dominante*, Pierre Bourdieu et Luc Boltanski, Raisons d'agir (2009)
 * *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975)
 * [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/doc-72.pdf) de *Peuple et culture*
 * *Histoire des bourses du travail*, Fernand Pelloutier (1901) [gallica](http://gallica.bnf.fr/ark:/12148/bpt6k23555r/)
@@ -224,7 +224,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Turning education upside down](http://opinionator.blogs.nytimes.com/2013/10/09/turning-education-upside-down/?_r=2), Tina Rosenberg, post du 9.10.2013
 * [In ‘Flipped’ Classrooms, a Method for Mastery](http://opinionator.blogs.nytimes.com/2013/10/23/in-flipped-classrooms-a-method-for-mastery/), Tina Rosenberg, post du 23.10.2013
 * [Learning for mastery](http://programs.honolulu.hawaii.edu/intranet/sites/programs.honolulu.hawaii.edu.intranet/files/upstf-student-success-bloom-1968.pdf), Benjamin Bloom, UCLA CSEIP (1968)
-* *Free to learn*, Peter Gray (2013) (voir aussi l'article [School is a prison — and damaging our kids ](http://www.salon.com/2013/08/26/school_is_a_prison_and_damaging_our_kids/))
+* *Free to learn*, Peter Gray (2013) (voir aussi son article [School is a prison — and damaging our kids ](http://www.salon.com/2013/08/26/school_is_a_prison_and_damaging_our_kids/))
 * *Le maître ignorant*, Jacques Rancière (1987)
 
 ## Radio
