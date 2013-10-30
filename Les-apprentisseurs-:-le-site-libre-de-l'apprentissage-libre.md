@@ -72,13 +72,46 @@ Parmi les milliers de manuels et vidéos concernant la réparation de vélos qui
 
 ## Le passionné
 
-Jean-Claude Pouy de Rocamadour est passionné par l'histoire du peuple et de la langue Yoruba, mais a du mal à trouver un public intérressé pour en discuter avec lui. Il n'a pas d'expérience dans l'enseignement et ne s'imagine même pas entrer dans le monde universitaire universitaire (à son âge!). Grâce aux conseils techniques de plusieurs personnes de son entourage, il a déjà pu contribuer à plusieurs pages Wikipédia sur le sujet : [Yoruba (peuple)](http://fr.wikipedia.org/wiki/Yoruba_%28peuple%29), [Yoruba (langue)](http://fr.wikipedia.org/wiki/Yoruba_%28langue%29), [Langues du Nigeria](http://fr.wikipedia.org/wiki/Langues_du_Nigeria), ...
+Jean-Claude Trinh de Rocamadour est passionné par l'histoire du peuple et de la langue Yoruba, mais a du mal à trouver un public intérressé pour en discuter avec lui. Il n'a pas d'expérience dans l'enseignement et ne s'imagine même pas entrer dans le monde universitaire universitaire (à son âge!). Grâce aux conseils techniques de plusieurs personnes de son entourage, il a déjà pu contribuer à plusieurs pages Wikipédia sur le sujet : [Yoruba (peuple)](http://fr.wikipedia.org/wiki/Yoruba_%28peuple%29), [Yoruba (langue)](http://fr.wikipedia.org/wiki/Yoruba_%28langue%29), [Langues du Nigeria](http://fr.wikipedia.org/wiki/Langues_du_Nigeria), ...
 
 En créant un parcours sur "Les apprentisseurs", il pourrait 
 * organiser ces pages Wikipédia existantes à sa sauce, en conseillant les personnes qui découvrent le sujet sur un ordre de lecture, 
 * ajouter des liens ou des annotations plus personnelles, sans se sentir limité par l'exigence d'objectivité de Wikipédia,
 * évoluer vers d'autres médias, par exemple des vidéos, pour présenter le sujet de facon plus conviviale,
 * rencontrer d'autres personnes intérressées par le sujet dans sa région, et pourquoi pas prendre des initiatives communes.
+
+# Les annotations
+
+Ici on ne note jamais, on annote!
+Annoter, c'est modifier une source en y ajoutant une touche personnelle, sûrement subjective, qui va sans doute la rendre détestable à certains utilisateurs, géniale à d'autres, mais en tout cas plus riche.
+Annoter, c'est tisser des liens entre différentes sources, les faire dialoguer, bref c'est un premier pas vers l'apprentissage.
+
+## Pour les textes
+
+L'annotation d'un texte est la plus facile à comprendre puisqu'elle est d'usage courant dans le cadre de  l'apprentissage classique: on souligne, on surligne, on gribouille dans la marge.
+Pourquoi ne pas rendre public le résultat de tout ce travail, et en faire profiter les autres?
+Et pourquoi se limiter à des annotations textuelles?
+Un texte pourrait aussi être annoté par une vidéo, par une image, par un son.
+
+Et même: quand une personne lit un texte devant nous, le texte n'est plus seulement un texte.
+Il y a des intentions, des accents, bref une facon de transmettre le contenu du texte.
+On peut donc dire aussi que la personne annote le texte pour nous en temps réel!
+
+## Pour les documents audiovisuels
+
+L'annotation de vidéos par du texte où des liens est proposée par [YouTube](http://www.youtube.com/t/annotations_about) depuis peu,
+de même que l'annotation de contenu audio par du texte par [SoundCloud](http://www.youtube.com/watch?v=SmvJqO5MoT8).
+L'annotation d'images par du texte est pratiquée quasiment depuis l'invention des arts graphiques, est devenue un élément incontournable des réseaux sociaux type Facebook.
+Et bien sûr, encore une fois, rien ne vaut l'annotation par une ou plusieurs humains, qui savent donner vie aux image avec leurs corps ou avec leurs voix.
+
+## Pour les personnes
+
+Les personnes peuvent annoter des contenus multimédias, c'est maintenant clair.
+Mais alors, qu'est-ce qu'annoter une personne, si ce n'est pas la noter, l'évaluer?
+Rappelez vous les gribouillis dans la marge: ils attirent l'attention sur certains points importants, ils expriment des enthousiasmes, des désaccords, bref ils répondent à la question "Qu'est-ce que ce texte a à nous apprendre?".
+Eh bien, pour les personnes, bah c'est pareil.
+
+
 
 # Organisation du site
 
@@ -118,59 +151,49 @@ La partie de droite correspond à l'espace virtuel de la plate-forme sur "Les ap
 
 ## Page d'un parcours
 
+L'idée serait d'organiser l'espace numérique d'un parcours sous forme de réseau fléché, reliant différentes sources.
+
 ![zoning de la page d'un parcours](http://farm6.staticflickr.com/5537/10538581374_4572e1ea9a.jpg)
 
 ## Page d'une initiative
+
+L'accès à la page d'une initiative pourrait éventuellement être retreint aux participantEs, c'est une question à débattre...
 
 ![zoning de la page d'une initiative](http://farm3.staticflickr.com/2856/10570734285_516231951f.jpg)
 
 ## Page d'une source textuelle
 
+Le texte au format HTML est affiché au centre et les annotations dans les marges.
+Suivant les possibilités techniques, on pourra aussi ajouter des surlignages, souslignages, etc.
+A priori en utilisant PDF.js on pourra aussi visualiser des documents PDF de cette  facon.
+
 ![zoning de la page d'une source images](http://farm4.staticflickr.com/3775/10539708066_896d6bf162.jpg)
 
 ## Page d'une source images
+
+On aura des annotations textuelles dans la marge, et il serait aussi bien de pouvoir dessiner des trucs par dessus l'image, pour attirer l'attention sur certaines zones, etc.
 
 ![zoning de la page d'une source images](http://farm4.staticflickr.com/3673/10570733495_359583c930.jpg)
 
 ## Page d'une source vidéo
 
+Au moment de la création d'une annotation, on spécifie un intervalle de temps pendant lequel elle doit s'afficher. Pour simplifier l'affichage, il devrait y avoir un certain nombre de "zones d'annotation" fixes (4 dans l'exemple ci-dessous), qui peuvent chacune recevoir soit un texte, soit une image.
+
 ![zoning de la page d'une source vidéo](http://farm3.staticflickr.com/2822/10571011393_5d0bcd4234.jpg)
 
 ## Page d'une source humaine
 
+Les fonctions de ce type de page ne sont pas encore définies très précisément.
+Pour le moment je pense aux fonctions suivantes:
+* contacter la personne
+* ajouter des annotations
+Il ne faut pas non plus que le site se facebookise.
+
+Ces annotations ne sont pas là pour permettre à de soit-disant autorités de juger les personnes,
+mais bien pour répondre aux questions "Comment mieux apprendre de ces personnes?" et "Qu'ai-je appris de cette personnne?".
+En gros, l'idée de ces annotations serait d'évoluer vers un système qui remplace la 'notation' et donc les diplômes. Tout ca est à réfléchir.
+
 ![zoning de la page d'une source humaine](http://farm3.staticflickr.com/2884/10538543195_946d38e83a.jpg)
-
-# Les annotations
-
-Ici on ne note jamais, on annote!
-Annoter, c'est modifier une source en y ajoutant une touche personnelle, sûrement subjective, qui va sans doute la rendre détestable à certains utilisateurs, géniale à d'autres, mais en tout cas plus riche.
-Annoter, c'est tisser des liens entre différentes sources, les faire dialoguer, bref c'est un premier pas vers l'apprentissage.
-
-## Pour les textes
-
-L'annotation d'un texte est la plus facile à comprendre puisqu'elle est d'usage courant dans le cadre de  l'apprentissage classique: on souligne, on surligne, on gribouille dans la marge.
-Pourquoi ne pas rendre public le résultat de tout ce travail, et en faire profiter les autres?
-Et pourquoi se limiter à des annotations textuelles?
-Un texte pourrait aussi être annoté par une vidéo, par une image, par un son.
-
-Et même: quand une personne lit un texte devant nous, le texte n'est plus seulement un texte.
-Il y a des intentions, des accents, bref une facon de transmettre le contenu du texte.
-On peut donc dire aussi que la personne annote le texte pour nous en temps réel!
-
-## Pour les documents audiovisuels
-
-L'annotation de vidéos par du texte où des liens est proposée par [YouTube](http://www.youtube.com/t/annotations_about) depuis peu,
-de même que l'annotation de contenu audio par du texte par [SoundCloud](http://www.youtube.com/watch?v=SmvJqO5MoT8).
-L'annotation d'images par du texte est pratiquée quasiment depuis l'invention des arts graphiques, est devenue un élément incontournable des réseaux sociaux type Facebook.
-Et bien sûr, encore une fois, rien ne vaut l'annotation par une ou plusieurs humains, qui savent donner vie aux image avec leurs corps ou avec leurs voix.
-
-## Pour les personnes
-
-Les personnes peuvent annoter des contenus multimédias, c'est maintenant clair.
-Mais alors, qu'est-ce qu'annoter une personne, si ce n'est pas la noter, l'évaluer?
-Rappelez vous les gribouillis dans la marge: ils attirent l'attention sur certains points importants, ils expriment des enthousiasmes, des désaccords, bref ils répondent à la question "Qu'est-ce que ce texte a à nous apprendre?".
-Eh bien, pour les personnes, bah c'est pareil.
-
 
 # Charte
 
@@ -179,7 +202,7 @@ c'est-à-dire respectant la charte suivante.
 
 1. L'apprentissage peut-être interrompu à tout moment selon la volonté des personnes impliquées et sans préjudice aucun.
 2. La relation d'apprentissage ne comporte aucun élément de domination non choisie, qu'elle soit liée au genre, à l'origine, à la nationalité, à la religion, ou autre.
-3. L'apprentissage ne contribue à justifier ou à mettre en place aucune relation de domination future.
+3. L'apprentissage ne contribue à justifier ou à mettre en place aucune relation de domination future, et en particulier n'a pas vocation à juger ou à classer les personnes.
 4. Les contenus immatériels de tous types produits dans le cadre de l'apprentissage sont en accès ouvert à tous et ne peuvent être utilisés à des fins marchandes.
 5. Les informations tenant à la vie privée des personnes impliquées ne sont pas divulguées contre leur gré.
 
