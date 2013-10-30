@@ -286,3 +286,19 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Peuple et culture](http://www.peuple-et-culture.org/)
 * [Alternative to school](http://alternativestoschool.com/)
 * [Freire Institute](http://www.freire.org/)
+
+# Aspects techniques
+
+## Plan informatique 
+
+Je prévois de développer le site en utilisant le framework Django/Python, en utilisant le plus de modules existants possibles, dont la recherche géolocale et l'environnement wiki qui sont deux postes lourds. Les visionneurs de contenus annotés devront sans doute être développés en grande partie en interne même si il y a des exemples dont on peut s'inspirer.
+
+Le code sera en open source et hébergé sur GitHub.
+L'internationalisation sera un défi important, qui ne pourra être relevé que grâce à la collaboration d'une première communauté d'utilisateurs francophones une fois qu'elle sera implantée.
+Il faudra étudier les différentes options pour l'hébergement. Je pense prendre contact à ce sujet avec l'association Tetaneutral à Toulouse.
+
+## Plan légal
+
+Le cadre légal à donner au projet est indéterminée pour le moment.
+Je pense privilégier la structure la plus légère possible.
+Pour financer l'hébergement il faudra une petite source de financement, et donc sans doute créer une association loi 1901. Durant la phase de lancement le financement pourra sans doute se faire par des dons de quelques particuliers, et ensuite on verra comment ca évolue.
