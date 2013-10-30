@@ -215,10 +215,10 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
 * [Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
 * *La production de l'idéologie dominante*, Pierre Bourdieu et Luc Boltanski, Raisons d'agir (2009)
-* *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975)
-* [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/doc-72.pdf) de *Peuple et culture*
+* *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975) : sur les racines politiques et idéologiques du mouvement d'étatisation de l'école primaire en France au XIXè siècle.
+* [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/doc-72.pdf) de *Peuple et culture*, réseau d'éducation populaire issu de la résistance en France pendant la guerre de 39-45,
 * *Histoire des bourses du travail*, Fernand Pelloutier (1901) [gallica](http://gallica.bnf.fr/ark:/12148/bpt6k23555r/)
-* [*Rabindranath Tagore on Education*](http://infed.org/mobi/rabindranath-tagore-on-education/) : sur Tagore et l'école de Santiniketan,
+* [*Rabindranath Tagore on Education*](http://infed.org/mobi/rabindranath-tagore-on-education/) (en anglais): sur les idées du poète et romancier Bengali Rabindranath Tagore concernant l'éducation, et en particulier sur l'école qu'il a lancée à Santiniketan,
 * [*Programme et Manifeste du Bauhaus*](http://www.dnk.de/_uploads/media/186_1919_Bauhaus.pdf) (en allemand), et la [traduction francaise](http://www.arkitekturbo.arq.br/bauhaus_manifesto_fra.html) du manifeste.
  
 ### Techniques d'apprentissage
@@ -229,6 +229,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * *Free to learn*, Peter Gray (2013) (voir aussi son article [School is a prison — and damaging our kids ](http://www.salon.com/2013/08/26/school_is_a_prison_and_damaging_our_kids/))
 * *Le maître ignorant*, Jacques Rancière (1987)
 * [*Pedagogy of the oppressed*](http://www.users.humboldt.edu/jwpowell/edreformFriere_pedagogy.pdf), Paulo Freire (1968)
+* [*Chuang Tzu as Teacher*](http://www.academia.edu/915394/Chuang_Tzu_as_Teacher_Pedagogical_Insights_from_the_Chuang_Tzu) (en anglais) : sur les idées pédagogiques de Zhuangzi, un philosophie chinois du 4eme siècle avant J.C
 
 ## Radio
 
