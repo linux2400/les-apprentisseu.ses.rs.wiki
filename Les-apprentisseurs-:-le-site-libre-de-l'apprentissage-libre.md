@@ -218,8 +218,9 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975) : sur les racines politiques et idéologiques du mouvement d'étatisation de l'école primaire en France au XIXè siècle.
 * [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/doc-72.pdf) de *Peuple et culture*, réseau d'éducation populaire issu de la résistance en France pendant la guerre de 39-45,
 * *Histoire des bourses du travail*, Fernand Pelloutier (1901) [gallica](http://gallica.bnf.fr/ark:/12148/bpt6k23555r/)
-* [*Rabindranath Tagore on Education*](http://infed.org/mobi/rabindranath-tagore-on-education/) (en anglais): sur les idées du poète et romancier Bengali Rabindranath Tagore concernant l'éducation, et en particulier sur l'école qu'il a lancée à Santiniketan,
-* [*Programme et Manifeste du Bauhaus*](http://www.dnk.de/_uploads/media/186_1919_Bauhaus.pdf) (en allemand), et la [traduction francaise](http://www.arkitekturbo.arq.br/bauhaus_manifesto_fra.html) du manifeste.
+* [*Rabindranath Tagore on Education*](http://infed.org/mobi/rabindranath-tagore-on-education/) (en anglais): sur les idées du poète et romancier Bengali Rabindranath Tagore concernant l'éducation, et en particulier sur l'école qu'il a lancée à Santiniketan.
+* [*Programme et Manifeste du Bauhaus*](http://www.dnk.de/_uploads/media/186_1919_Bauhaus.pdf) (en allemand), et la [traduction francaise](http://www.arkitekturbo.arq.br/bauhaus_manifesto_fra.html) du manifeste, rédigé par l'architecte Walter Gropius en 1919 au moment de la fondation de la nouvelle école d'art du Bauhaus à Weimar. Le manifeste prône la déconstruction des frontières entre art et artisanat et place la créativité des étudiants au coeur de la démarche pédagogique.
+* [*African Ways of Knowing and Pedagogy Revisited*](http://ejournals.library.ualberta.ca/index.php/JCIE/article/download/1025/683), Constantine Ngara (2007) : une perspective africaine sur la connaissance et la pédagogie.
  
 ### Techniques d'apprentissage
 
@@ -240,7 +241,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 ## Vidéo
 
 * La [conférence gesticulée](http://www.scoplepave.org/l-education-populaire-monsieur-ils-n-en-ont-pas) de Franck Lepage sur l'éducation populaire.
-* [Chomsky/Gardner/Chiesa](http://www.youtube.com/watch?v=2Ll6M0cXV54) sur Paulo Freire.
+
 ## Sites internet
 
 ### Horizontaux
