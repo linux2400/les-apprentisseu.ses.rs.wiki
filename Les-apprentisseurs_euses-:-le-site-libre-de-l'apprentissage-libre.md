@@ -6,13 +6,13 @@ L'idée de départ est de créer un site internet qui répertorie les opportunit
 
 Pour bien insister sur l'aspect horizontal, je préfére le mot "apprentissage" au mot "éducation". En effet, tandis que l'étymologie du second insinue qu'un guide tire les personnes hors de leur ignorance première (intention fort noble au demeurant), le premier laisse toute sa place à la volonté de sujets qui s'approprient la connaissance en allant la chercher là où elle se trouve, et ce à leur propre manière.
 
-Pour enfoncer ce clou encore un peu plus, je propose de désigner les personnes qui se lancent dans cette entreprise par le néologisme "apprentisseur" : ils apprennent et en même temps ils tissent des liens. On pourrait même dire "apprenforgeurs", puisqu'ils forgent aussi leurs armes, et pourquoi pas "apprenkiffeurs", puisqu'ils kiffent bien!
+Pour enfoncer ce clou encore un peu plus, je propose de désigner les personnes qui se lancent dans cette entreprise par le néologisme "apprentisseurs_euses" : ils apprennent et en même temps ils tissent des liens. On pourrait même dire "apprenforgeurs_euses", puisqu'ils_elles forgent aussi leurs armes, et pourquoi pas "apprenkiffeurs_euses", puisqu'ils_elles kiffent bien!
 
 Bref:
 Il y a des envies d'apprendre. /
 Il y a des idées, des savoirs, des désirs, des arts. /
 Développons l'apprentissage à tous les niveaux. /
-Devenons tous des apprentisseurs!
+Devenons tous_tes des apprentisseurs_euses!
 
 ## Concepts clés
 
