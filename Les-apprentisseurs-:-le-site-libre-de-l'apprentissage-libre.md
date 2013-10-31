@@ -21,7 +21,7 @@ Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpt
 * Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre. *Exemple: une note dans la marge, comme celle, fameuse, laissée par [Pierre de Fermat](http://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat) :  "J’ai trouvé une merveilleuse démonstration de cette proposition, mais la marge est trop étroite pour la contenir."*
 * Un **parcours** est une façon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment... *Exemple: la [classe libre](http://www.coursflorent.fr/formation/classe-libre) du cours Florent*.
 * Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques. *Exemple: la SCOP [Le Pavé](http://www.scoplepave.org/)*.
-* Une **initiative** est l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage. *Exemple: [l'Open Bidouille Camp](http://www.scoplepave.org/)*.
+* Une **initiative** est l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage. *Exemple: [l'Open Bidouille Camp](http://openbidouille.net/)*.
 
 ## Étapes clés
 
