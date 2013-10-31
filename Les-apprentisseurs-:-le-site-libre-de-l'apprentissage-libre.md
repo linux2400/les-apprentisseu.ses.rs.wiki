@@ -2,7 +2,7 @@
 
 ## Introduction
 
-L'idée de départ est de créer un site internet qui répertorie les opportunités d'apprentissage libre et en facilite l'accès à tous_tes, et donc, on l'espère, encourage les nouvelles initiatives dans ce domaine, afin de recréer du lien social, du plaisir d'apprendre, de la puissance d'agir. Il s'inscrit donc dans une démarche d'éducation populaire. Puisque le peuple doit faire sa propre éducation, le site sera un "wiki", c'est à dire que toutes les pages en seront modififiable à tout moment par tous_tes ses utilisateur_rices.
+L'idée de départ est de créer un site internet qui répertorie les opportunités d'apprentissage libre et en facilite l'accès à [tous_tes](http://fr.wikipedia.org/wiki/Langage_non_sexiste), et donc, on l'espère, encourage les nouvelles initiatives dans ce domaine, afin de recréer du lien social, du plaisir d'apprendre, de la puissance d'agir. Il s'inscrit donc dans une démarche d'éducation populaire. Puisque le peuple doit faire sa propre éducation, le site sera un "wiki", c'est à dire que toutes les pages en seront modifiable à tout moment par tous_tes ses utilisateur_rices.
 
 Pour bien insister sur l'aspect horizontal, je préfére le mot "apprentissage" au mot "éducation". En effet, tandis que l'étymologie du second insinue qu'un guide tire les personnes hors de leur ignorance première (intention fort noble au demeurant), le premier laisse toute sa place à la volonté de sujets qui s'approprient la connaissance en allant la chercher là où elle se trouve, et ce à leur propre manière.
 
@@ -17,8 +17,8 @@ Devenons tous des apprentisseurs!
 ## Concepts clés
 
 * Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être appris_es. 
-Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpture en bronze, ou, bien sûr, d'une personne humaine. *Exemple: la pierre de Rosette.*
-* Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre. *Exemple: une note dans la marge, comme celle, fameuse, laissée par Pierre de Fermat :  "J’ai trouvé une merveilleuse démonstration de cette proposition, mais la marge est trop étroite pour la contenir."*
+Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpture en bronze, ou, bien sûr, d'une personne humaine. *Exemple: la [pierre de Rosette](http://fr.wikipedia.org/wiki/Pierre_de_Rosette).*
+* Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre. *Exemple: une note dans la marge, comme celle, fameuse, laissée par [Pierre de Fermat](http://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat) :  "J’ai trouvé une merveilleuse démonstration de cette proposition, mais la marge est trop étroite pour la contenir."*
 * Un **parcours** est une façon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment... *Exemple: la [classe libre](http://www.coursflorent.fr/formation/classe-libre) du cours Florent*.
 * Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques. *Exemple: la SCOP [Le Pavé](http://www.scoplepave.org/)*.
 * Une **initiative** est l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage. *Exemple: [l'Open Bidouille Camp](http://www.scoplepave.org/)*.
