@@ -1,0 +1,1 @@
+La page s'est déplacée [ici](https://github.com/linux2400/les-apprentisseurs/wiki/Les-apprentisseurs_euses-:-le-site-libre-de-l'apprentissage-libre)!
