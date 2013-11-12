@@ -251,6 +251,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 
 ### Horizontaux
 
+* [WikiHow](www.wikihow.com) : catalogue de savoirs-faire sur des sujets divers sous forme de wiki
 * [Wikiversity](www.wikiversity.org) : université libre entièrement en ligne sous forme de wiki.
 * [p2pu](p2pu.org) : université libre en ligne, tout le monde peut créer des cours mais c'est seulement en ligne
 * [TED ed](ed.ted.com) : interface en ligne pour ajouter des annotations aux vidéos youtube
@@ -267,6 +268,11 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [eDX](www.edx.org) : idem
 * [udacity](www.udacity.org) : idem
 * [Flipped mastery learning](http://www.flippedmath.com/) : auto-apprentissage inversé des maths (vidéos faites pour être regardées chez eux par des élèves qui discutent ensuite ce qu'ils ont compris avec des profs lors des heures de cours, selon le principe de l'école inversée).
+
+### Site émanant des médias traditionnels
+
+* [About.com](www.about.com) : vieux site d'apprentissage (depuis 1996) répertoriant des contenus produits par des 'experts' sur des sujets très variés.
+* [Howstuffworks](www.howstuffworks.com) : un peu du même style, cette fois par le groupe Discovery (Discovery Channel...) 
 
 ### Commerciaux
 
@@ -286,6 +292,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Peuple et culture](http://www.peuple-et-culture.org/)
 * [Alternative to school](http://alternativestoschool.com/)
 * [Freire Institute](http://www.freire.org/)
+* [Concordia](http://www.concordia-association.org) : acteur historique des chantiers bénévoles internationaux
 
 # Aspects techniques
 
