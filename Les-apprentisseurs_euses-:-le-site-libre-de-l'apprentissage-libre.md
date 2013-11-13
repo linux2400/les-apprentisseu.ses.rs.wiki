@@ -283,16 +283,17 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 
 ## Collectifs et associations militantes
 
-* [Vent debout](www.vent-debout.org)
-* [Le pavé](www.scoplepave.org)
+* [Vent debout](www.vent-debout.org) : SCOP d'éducation populaire sur Toulouse
+* [Le pavé](www.scoplepave.org) : idem sur Rennes
 * [L'engrenage](http://lengrenage.blogspot.com/)
 * [L'orage](www.scoplorage.org)
 * [Ligue de l'enseignement](www.laligue.org)
 * [Open Knowledge Foundation](okfn.org)
 * [Peuple et culture](http://www.peuple-et-culture.org/)
 * [Alternative to school](http://alternativestoschool.com/)
-* [Freire Institute](http://www.freire.org/)
+* [Freire Institute](http://www.freire.org/) : fondation promouvant les idées de Freire 
 * [Concordia](http://www.concordia-association.org) : acteur historique des chantiers bénévoles internationaux
+* [Printemps de l'éducation](http://www.printemps-education.org/) : alliance citoyenne pour un renouveau de l'éducation
 
 # Aspects techniques
 
