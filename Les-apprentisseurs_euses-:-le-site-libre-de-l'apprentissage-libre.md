@@ -295,6 +295,11 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Concordia](http://www.concordia-association.org) : acteur historique des chantiers bénévoles internationaux
 * [Printemps de l'éducation](http://www.printemps-education.org/) : alliance citoyenne pour un renouveau de l'éducation
 
+## Quelques citations amusantes...
+
+* _C'est par nous-mêmes que nous décidons des affaires, que nous nous en faisons un compte exact pour nous, la parole n'est pas nuisible à l'action, ce qui l'est, c'est de ne pas se renseigner par la parole avant de se lancer dans l'action. Voici donc en quoi nous nous distinguons : nous savons à la fois apporter de l'audace et de la réflexion dans nos entreprises. Les autres, l'ignorance les rend hardis, la réflexion indécis. Or ceux-là doivent être jugés les plus valeureux qui, tout en connaissant exactement les difficultés et les agréments de la vie, ne se détournent pas des dangers._
+Thucydide, Oraison funèbre prononcée par Périclès en l'honneur des soldats athéniens (vers 430 av. J.C.)
+
 # Aspects techniques
 
 ## Plan informatique 
