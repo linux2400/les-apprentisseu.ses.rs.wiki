@@ -248,6 +248,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * La [conférence gesticulée](http://www.scoplepave.org/l-education-populaire-monsieur-ils-n-en-ont-pas) de Franck Lepage sur l'éducation populaire.
 * [Conversation](http://www.youtube.com/watch?v=-SOw55BU7yg) entre Noam Chomsky, Howard Gardner, et Bruno della Chiesa (2013) au sujet des théories de Freire.
 * [Conférence de Bernard Stiegler](http://www.youtube.com/watch?v=1r0SZA_LOuU) : dans le cadre de SOS Amitié. Au départ il pose le lien entre un défaut de transmission chronique des savoirs même très basiques (par exemple en ce qui concerne le soin des jeunes enfants) et l'augmentation de la grande solitude et de l'exclusion. Le reste de la conférence concerne les réseaux sociaux internet.
+* [Encore Bernard Stiegler](http://www.youtube.com/watch?v=7sTVEN4BTi8) : sur l'opposition "top-down" /"bottom-up" et son dépassement
 
 ## Sites internet
 
@@ -283,12 +284,17 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [code school](https://www.codeschool.com) : école d'apprentissage de la programmation en ligne, payante
 * [open sesame](https://www.opensesame.com) : online training course for your business
 
-## Collectifs et associations militantes
+## Collectifs, associations, universités populaires
+
+### Collectifs d'éducation populaire 
 
 * [Vent debout](www.vent-debout.org) : SCOP d'éducation populaire sur Toulouse
 * [Le pavé](www.scoplepave.org) : idem sur Rennes
 * [L'engrenage](http://lengrenage.blogspot.com/)
 * [L'orage](www.scoplorage.org)
+
+### Association de défense et de promotion
+
 * [Ligue de l'enseignement](www.laligue.org)
 * [Open Knowledge Foundation](okfn.org)
 * [Peuple et culture](http://www.peuple-et-culture.org/)
@@ -296,6 +302,11 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Freire Institute](http://www.freire.org/) : fondation promouvant les idées de Freire 
 * [Concordia](http://www.concordia-association.org) : acteur historique des chantiers bénévoles internationaux
 * [Printemps de l'éducation](http://www.printemps-education.org/) : alliance citoyenne pour un renouveau de l'éducation
+
+### Quelques exemples connus de cours en accès ouvert gratuit (parmi des millions d'inconnus)
+
+* Les cours du [collège de France](http://www.college-de-france.fr/site/college/index.htm) (depuis 1530...)
+* [L'École de philosophie d'Épineuil-le-Fleuriel](http://pharmakon.fr/wordpress/)
 
 ## Quelques citations amusantes...
 
