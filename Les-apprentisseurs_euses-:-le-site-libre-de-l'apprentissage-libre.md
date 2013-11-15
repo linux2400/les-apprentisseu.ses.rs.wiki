@@ -235,7 +235,8 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * *Free to learn*, Peter Gray (2013) (voir aussi son article [School is a prison — and damaging our kids ](http://www.salon.com/2013/08/26/school_is_a_prison_and_damaging_our_kids/))
 * *Le maître ignorant*, Jacques Rancière (1987)
 * [*Pedagogy of the oppressed*](http://www.users.humboldt.edu/jwpowell/edreformFriere_pedagogy.pdf), Paulo Freire (1968)
-* [*Chuang Tzu as Teacher*](http://www.academia.edu/915394/Chuang_Tzu_as_Teacher_Pedagogical_Insights_from_the_Chuang_Tzu) (en anglais) : sur les idées pédagogiques de Zhuangzi, un philosophie chinois du 4eme siècle avant J.C
+* [*Chuang Tzu as Teacher*](http://www.academia.edu/915394/Chuang_Tzu_as_Teacher_Pedagogical_Insights_from_the_Chuang_Tzu) (en anglais) : sur les idées pédagogiques de Zhuangzi (=Chuang Tzu), un philosophie chinois du 4eme siècle avant J.C
+* [Le boucher de Zhuangzi](http://tongyeouki.com/2013/02/25/le-boucher-de-zhuangzi/) : l'histoire du boucher Ting
 
 ## Radio
 
