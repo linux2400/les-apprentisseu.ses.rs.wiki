@@ -260,6 +260,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [p2pu](p2pu.org) : université libre en ligne, tout le monde peut créer des cours mais c'est seulement en ligne
 * [TED ed](ed.ted.com) : interface en ligne pour ajouter des annotations aux vidéos youtube
 * [Skillshare](www.skillshare.com) : répertoire de classes aussi bien en ligne que hors ligne, mais ce n'est pas un wiki, et surtout les classes sont seulement ouvertes aux utilisateurs de skillshare, avec paiement en ligne...
+* [Unishared](http://www.unishared.com/) : prise de notes collaborative
 
 ### Académiques
 
