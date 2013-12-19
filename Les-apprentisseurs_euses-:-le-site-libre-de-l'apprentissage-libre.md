@@ -243,6 +243,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Les pieds sur terre du 24.10.2013](http://www.franceculture.fr/emission-les-pieds-sur-terre-plongee-dans-la-piscine-de-l-ecole-42-2013-10-24) : plongée dans la piscine de l'école 42, par Émilie Chaudet et Séverine Cassar. 
 * [La fabrique de l'histoire du 11.06.2012](http://www.franceculture.fr/player/reecouter?play=4641212) : utilisation de la télévision par l'éducation nationale...
 * [La fabrique de l'histoire du 08.01.2013](http://www.franceculture.fr/player/reecouter?play=4560319) : histoire de Célestin Freinet.
+* [Charlotte Nordmann: L'école est organisée pour créer des hiérarchies](http://www.radio-univers.com/?p=17409), sur Radio Univers, le 17.12.2013
 
 ## Vidéo
 
