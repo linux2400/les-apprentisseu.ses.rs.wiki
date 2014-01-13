@@ -317,6 +317,10 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 
 Thucydide, Oraison funèbre prononcée par Périclès en l'honneur des soldats athéniens (vers 430 av. J.C.)
 
+"Monsieur, j'ai consacré hier deux heures à ne pas faire votre devoir. Non, non, je n'ai pas fait autre chose, je me suis assis à la table de travail, j'ai sorti mon cahier de texte, j'ai lu l'énoncé et, pendant deux heures, je me suis retrouvé dans un état de sidération mathématique, une paralysie mentale dont je ne suis sorti qu'en entendant ma mère m'appeler pour passer à table. Vous le voyez, je n'ai pas fait votre devoir, mais j'y ai bel et bien consacré ces deux heures. Après le dîner il était trop tard, une nouvelle séance de catalepsie m'attendait : mon exercice d'anglais."
+
+Danniel Pennac, Chagrins d'école
+
 # Aspects techniques
 
 ## Plan informatique 
