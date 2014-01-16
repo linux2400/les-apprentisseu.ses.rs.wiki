@@ -252,6 +252,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Conversation](http://www.youtube.com/watch?v=-SOw55BU7yg) entre Noam Chomsky, Howard Gardner, et Bruno della Chiesa (2013) au sujet des théories de Freire.
 * [Conférence de Bernard Stiegler](http://www.youtube.com/watch?v=1r0SZA_LOuU) : dans le cadre de SOS Amitié. Au départ il pose le lien entre un défaut de transmission chronique des savoirs même très basiques (par exemple en ce qui concerne le soin des jeunes enfants) et l'augmentation de la grande solitude et de l'exclusion. Le reste de la conférence concerne les réseaux sociaux internet.
 * [Encore Bernard Stiegler](http://www.youtube.com/watch?v=7sTVEN4BTi8) : sur l'opposition "top-down" /"bottom-up" et son dépassement
+* [Le générique du dessin animé "Le collège fou, fou, fou"](http://www.youtube.com/watch?v=jLR6guqEF3Y)
 
 ## Sites internet
 
