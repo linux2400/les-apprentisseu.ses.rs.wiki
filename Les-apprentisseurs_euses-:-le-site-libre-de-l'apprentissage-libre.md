@@ -305,6 +305,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Ligue de l'enseignement](www.laligue.org)
 * [Open Knowledge Foundation](okfn.org)
 * [Peuple et culture](http://www.peuple-et-culture.org/)
+* [Culture et liberté](http://www.culture-et-liberte.asso.fr/)
 * [Alternative to school](http://alternativestoschool.com/)
 * [Freire Institute](http://www.freire.org/) : fondation promouvant les idées de Freire 
 * [Concordia](http://www.concordia-association.org) : acteur historique des chantiers bénévoles internationaux
