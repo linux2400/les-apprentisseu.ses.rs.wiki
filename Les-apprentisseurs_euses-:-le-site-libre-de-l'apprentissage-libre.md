@@ -278,6 +278,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 * [Flipped mastery learning](http://www.flippedmath.com/) : auto-apprentissage inversé des maths (vidéos faites pour être regardées chez eux par des élèves qui discutent ensuite ce qu'ils ont compris avec des profs lors des heures de cours, selon le principe de l'école inversée).
 * [Le portail des universités numériques francaises](http://www.france-universite-numerique.fr/), regroupant plusieurs projets pilotés par le ministère
 * [L'université ouverte des humanités](http://www.uoh.fr), l'un de ces projets
+* [Flat World Knowledge](http://catalog.flatworldknowledge.com/), méta-bibliothèque de livres de cours universitaires en accès ouvert, pouvant être annotés par les lect-eurs-ices. 
 
 ### Site émanant des médias traditionnels
 
