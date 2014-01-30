@@ -2,21 +2,21 @@
 
 ## Introduction
 
-L'idée de départ est de créer un site internet qui répertorie les opportunités d'apprentissage libre et en facilite l'accès à [tous_tes](http://fr.wikipedia.org/wiki/Langage_non_sexiste), et donc, on l'espère, encourage les nouvelles initiatives dans ce domaine, afin de recréer du lien social, du plaisir d'apprendre, de la puissance d'agir. Il s'inscrit donc dans une démarche d'éducation populaire. Puisque le peuple doit faire sa propre éducation, le site sera un "wiki", c'est à dire que toutes les pages en seront modifiable à tout moment par tous_tes ses utilisateur_rices.
+L'idée de départ est de créer un site internet qui répertorie les opportunités d'apprentissage libre et en facilite l'accès à [tous-tes](http://fr.wikipedia.org/wiki/Langage_non_sexiste), et donc, on l'espère, encourage les nouvelles initiatives dans ce domaine, afin de recréer du lien social, du plaisir d'apprendre, de la puissance d'agir. Il s'inscrit donc dans une démarche d'éducation populaire. Puisque le peuple doit faire sa propre éducation, le site sera un "wiki", c'est à dire que toutes les pages en seront modifiable à tout moment par tous-tes ses utilisateur-rices.
 
 Pour bien insister sur l'aspect horizontal, je préfére le mot "apprentissage" au mot "éducation". En effet, tandis que l'étymologie du second insinue qu'un guide tire les personnes hors de leur ignorance première (intention fort noble au demeurant), le premier laisse toute sa place à la volonté de sujets qui s'approprient la connaissance en allant la chercher là où elle se trouve, et ce à leur propre manière.
 
-Pour enfoncer ce clou encore un peu plus, je propose de désigner les personnes qui se lancent dans cette entreprise par le néologisme "apprentisseurs_euses" : ils apprennent et en même temps ils tissent des liens. On pourrait même dire "apprenforgeurs_euses", puisqu'ils_elles forgent aussi leurs armes, et pourquoi pas "apprenkiffeurs_euses", puisqu'ils_elles kiffent bien!
+Pour enfoncer ce clou encore un peu plus, je propose de désigner les personnes qui se lancent dans cette entreprise par le néologisme "apprentisseurs-euses" : ils apprennent et en même temps ils tissent des liens. On pourrait même dire "apprenforgeurs-euses", puisqu'ils_elles forgent aussi leurs armes, et pourquoi pas "apprenkiffeurs-euses", puisqu'ils-elles kiffent bien!
 
 Bref:
 Il y a des envies d'apprendre. /
 Il y a des idées, des savoirs, des désirs, des arts. /
 Développons l'apprentissage à tous les niveaux. /
-Devenons tous_tes des apprentisseurs_euses!
+Devenons tous-tes des apprentisseurs-euses!
 
 ## Concepts clés
 
-* Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être appris_es. 
+* Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être appris-es. 
 Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpture en bronze, ou, bien sûr, d'une personne humaine. *Exemple: la [pierre de Rosette](http://fr.wikipedia.org/wiki/Pierre_de_Rosette).*
 * Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre. *Exemple: une note dans la marge, comme celle, fameuse, laissée par [Pierre de Fermat](http://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat) :  "J’ai trouvé une merveilleuse démonstration de cette proposition, mais la marge est trop étroite pour la contenir."*
 * Un **parcours** est une façon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment... *Exemple: la [classe libre](http://www.coursflorent.fr/formation/classe-libre) du cours Florent*.
@@ -33,7 +33,7 @@ Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpt
 6. Montage d'une structure de financement légère type fondation ou association
 7. Déploiement public 
 
-# Quelques stéréotypes d'utilisatrices_eurs
+# Quelques stéréotypes d'utilisatrices-eurs
 
 ## Le cours particulier à but lucratif
 
@@ -120,8 +120,8 @@ Eh bah, pour les personnes, c'est pareil. Les annotations seront de très courts
 
 # Organisation du site
 
-Le site se présente avant tout comme un répertoire de sources annotées, de parcours et de plates-formes, dans lequel les utilisateurs font des recherches pour avoir accès aux apprentissages souhaités.
-Ce répertoire est accessible sous forme de wiki, toutes les entrées étant créables et modifiables à tout moment par les utilisateurs eux-mêmes.
+Le site se présente avant tout comme un répertoire de sources annotées, de parcours et de plates-formes, dans lequel les utilisateurs-rices font des recherches pour avoir accès aux apprentissages souhaités.
+Ce répertoire est accessible sous forme de wiki, toutes les entrées étant créables et modifiables à tout moment par les utilisateurs-rices eux-mêmes.
 La distinction entre *sources*, *parcours* et *plates-formes* est soulignée par un code couleur repris sur toutes les pages du site (le choix des couleurs n'a pas encore été fait).
 
 Pour chaque type de source, une application de visionnage, adaptée à la présence d'annotations, sera proposée sur le site. Les données de la source seront autant que possible stockées sur des sites extérieurs, et seules les annotations seront stockées sur notre serveur et ajoutées à la volée lors du visionnage. L'interface devra aussi permettre la modification et l'ajout d'annotations.
@@ -267,6 +267,7 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 
 ### Académiques
 
+* [MIT OpenCourseWare](http://ocw.mit.edu/index.htm) : le MIT a été une des premières grandes institutions américaines à mettre ses cours en ligne en libre accès
 * [udemy](https://www.udemy.com) : classes en ligne faites par des "experts" (prix de 0 à 500 euros sur page d'accueil)
 * [Saylor](www.saylor.org) : cours en ligne organisés sous forme de cursus (exemple: biologie, art...) avec examens en ligne à la fin. tout gratuit. basé essentiellement sur du contenu déjà existant en ligne
 * [ck-12](www.ck12.org) : semble être un repository de contenu mais pas très facile d'accès
