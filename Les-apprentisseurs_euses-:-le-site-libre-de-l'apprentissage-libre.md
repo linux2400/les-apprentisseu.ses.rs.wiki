@@ -40,7 +40,7 @@ Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpt
 Lucile Pujot de Caen, sait jouer de la guitare et aimerait gagner un peu d'argent en transmettant son savoir-faire et son art.
 Elle ne possède pas de site web, et communique pour le moment par bouche à oreilles, petites annonces papier, et facebook.
 Elle, ou un de ses fans, pourra créer un *parcours* sur "Les apprentisseurs" qui non seulement donnera accès à toutes les informations permettant de la joindre, augmentant ainsi de beaucoup sa visibilité, mais permettra aussi, dans un second temps, de:
-* consulter les annotations des apprenants afin d'adapter au mieux le contenu des cours,
+* consulter les annotations des apprentisseurs afin d'adapter au mieux le contenu des cours,
 * tisser des liens sociaux entre les personnes ayant suivi son enseignement,
 * pointer vers des contenus éducatifs liés (partitions, méthodes),
 * créer des contacts avec d'autres enseignants afin de monter, pourquoi pas, une plate-forme,
@@ -59,7 +59,7 @@ Une fois positionnée comme plate-forme sur "Les apprentisseurs", elle pourra:
 * enrichir son enseignement par ces mêmes contenus,
 * renforcer les liens entre ses membres en utilisant les applications forum, mailing list, etc,
 * renforcer également les interfaces entre les différents parcours disponibles, et peut-être inciter à l'apparition de nouveaux parcours,
-* attirer de nouveaux membres, qu'ils soient enseignants, apprenants, ou les deux,
+* attirer de nouveaux membres,
 * garder facilement la trace de ses activitées passées.
 
 En tant qu'individus, les membres ou plus largement le public de l'association bénéficiera aussi
