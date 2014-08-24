@@ -211,6 +211,38 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 4. Les contenus immatériels de tous types produits dans le cadre de l'apprentissage sont en accès ouvert à tous et ne peuvent être utilisés à des fins marchandes.
 5. Les informations tenant à la vie privée des personnes impliquées ne sont pas divulguées contre leur gré.
 
+# Profils, restrictions d'accès aux données, non-mixité
+
+## Protection des données
+
+À partir du moment où des données sont mises en ligne, se pose la question de limiter ou non leur visibilité à certaines catégories d'utilisat-rice-eur-s.
+Le principe choisi consiste à rendre tout le contenu complètement public, **sauf** :
+* les pages d'initiative, dont la visibilité peut être restreinte au moment de leur création,
+* certaines données sur les sources humaines, qui ne peuvent être ajoutées que par la personne elle-même (voir plus bas).
+
+Cela implique qu'en dehors de ces deux cas, aucune données 'sensible' ne doit pouvoir être publiée sans l'accord des personnes concernées.
+
+## Comptes
+
+Les utilisat-rice-eur-s réguli-er-ère-s peuvent se créer des comptes sur le site.
+Cela leur permet de:
+* retrouver des listes de pages favorites,
+* s'identifier lors de la participation à des initiatives (si souhaité)
+* ajouter des données personnelles à leur référencement en tant que source humaine
+
+## Parcours automatique
+
+Lorsqu'une personne se déplace entre différentes pages du site, son parcours est automatiquement mémorisé.
+Cela permettre de revenir facilement en arrière (un peu comme l'historique du navigateur, mais enrichit en exploitant le système d'arborescence des parcours).
+Ce parcours personnel n'est bien sûr pas accessibles aux autres.
+Mais à tout moment, une procédure très simple permet de lui donner un nom et de le rendre public pour en faire profiter les autres.
+
+## Participation à des initiatives
+
+La participation à une initiative peut être soit laissées en accès complètement ouvert, soit soumise à l'approbation des personnes déjà participant-e-s. Cette approbation peut se faire soit au consensus, soit par une seule personne (co-optation).
+La visibilité de chaque élément présent sur la page d'une initiative (forum, agenda...) peut ensuite être restreinte aux participant-e-s.
+Ce système permet en particulier de proposer des évènements non-mixtes.
+
 # Quelques références
 
 ## Textes
