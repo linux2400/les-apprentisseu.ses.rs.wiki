@@ -16,12 +16,11 @@ Devenons tous-tes des apprentisseurs-euses!
 
 ## Concepts clés
 
-* Une **source** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être appris-es. 
+* Une **ressource** est un endroit où des idées, des savoirs, des désirs, des arts, etc.,  sont disponibles pour être appris-es. 
 Il peut s'agir d'un texte, d'un document audiovisuel, d'un papyrus, d'une sculpture en bronze, ou, bien sûr, d'une personne humaine. *Exemple: la [pierre de Rosette](http://fr.wikipedia.org/wiki/Pierre_de_Rosette).*
-* Une **annotation** est un petit ajout modifiant une source pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre. *Exemple: une note dans la marge, comme celle, fameuse, laissée par [Pierre de Fermat](http://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat) :  "J’ai trouvé une merveilleuse démonstration de cette proposition, mais la marge est trop étroite pour la contenir."*
-* Un **parcours** est une façon d'apprendre d'une ou plusieurs sources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment... *Exemple: la [classe libre](http://www.coursflorent.fr/formation/classe-libre) du cours Florent*.
-* Une **plate-forme** est une entité regroupant un ou plusieurs parcours, reconnus comme ayant des points communs, qu'ils soient de nature idéologique, techniques, géographiques, ou atypiques. *Exemple: la SCOP [Le Pavé](http://www.scoplepave.org/)*.
-* Une **initiative** est l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage. *Exemple: [l'Open Bidouille Camp](http://openbidouille.net/)*.
+* Une **annotation** est un petit ajout modifiant une ressource pour la rendre plus précise, plus intelligible, plus drôle, plus attrayante, plus choquante, ou autre. *Exemple: une note dans la marge, comme celle, fameuse, laissée par [Pierre de Fermat](http://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat) :  "J’ai trouvé une merveilleuse démonstration de cette proposition, mais la marge est trop étroite pour la contenir."*
+* Une **rencontre** est un type de ressource un peu particulier, qui concerne l'organisation d'une ou plusieurs rencontre(s) physique(s) entre personnes dans un but d'apprentissage. *Exemple: [l'Open Bidouille Camp](http://openbidouille.net/)*.
+* Un **parcours** est une façon d'apprendre d'une ou plusieurs ressources, peut-être dans un certain ordre, peut-être dans un certain contexte, peut-être dans un certain but, peut-être à un certain moment... *Exemple: la [classe libre](http://www.coursflorent.fr/formation/classe-libre) du cours Florent*. Un parcours peut aussi être considéré dans sa globalité comme une ressource, et inclus par exemple dans un autre parcours plus vaste.
 
 ## Étapes clés
 
@@ -43,7 +42,7 @@ Elle, ou un de ses fans, pourra créer un *parcours* sur "Les apprentisseurs" qu
 * consulter les annotations des apprentisseurs afin d'adapter au mieux le contenu des cours,
 * tisser des liens sociaux entre les personnes ayant suivi son enseignement,
 * pointer vers des contenus éducatifs liés (partitions, méthodes),
-* créer des contacts avec d'autres enseignants afin de monter, pourquoi pas, une plate-forme,
+* créer des contacts avec d'autres enseignants afin de monter, pourquoi pas, un parcours,
 * mieux organiser l'enseignement grâce aux applications agenda, forum, etc,
 * exploiter les outils numériques pour explorer de nouvelles voies d'enseignement (vidéoconférence par exemple)
 
@@ -53,7 +52,7 @@ L'association "La Ménagerie", plate-forme du théâtre francophone à Berlin,
 propose de nombreux ateliers de théâtre francophone et franco-allemand, organise des évènements (représentations, rencontres, lectures...), et produit du contenu issu de sa réflexion et de ses activités propres (textes, vidéos, images) qu'elle aimerait diffuser largement.
 Elle possède déjà un [site web](http://www.lamenagerie.org), qu'elle a développé en interne, ainsi qu'un certain nombre d'outils techniques (base de données des membres, mailing list, outils de communication divers,...).
 
-Une fois positionnée comme plate-forme sur "Les apprentisseurs", elle pourra:
+Une fois positionnée comme parcours sur "Les apprentisseurses", elle pourra:
 * créer un espace où les différents parcours pédagogiques qu'elle propose auront leur place,
 * diffuser largement des contenus non commerciaux (textes, vidéos...),
 * enrichir son enseignement par ces mêmes contenus,
@@ -89,8 +88,8 @@ En créant un parcours sur "Les apprentisseurs", il pourrait
 # Les annotations
 
 Ici on ne note jamais, on annote!
-Annoter, c'est modifier une source en y ajoutant une touche personnelle, sûrement subjective, qui va sans doute la rendre détestable à certains utilisateurs, géniale à d'autres, mais en tout cas plus riche.
-Annoter, c'est tisser des liens entre différentes sources, les faire dialoguer, bref c'est un premier pas vers l'apprentissage.
+Annoter, c'est modifier une ressource en y ajoutant une touche personnelle, sûrement subjective, qui va sans doute la rendre détestable à certains utilisateurs, géniale à d'autres, mais en tout cas plus riche.
+Annoter, c'est tisser des liens entre différentes ressources, les faire dialoguer, bref c'est un premier pas vers l'apprentissage.
 
 ## Pour les textes
 
@@ -120,13 +119,14 @@ Eh bah, pour les personnes, c'est pareil. Les annotations seront de très courts
 
 # Organisation du site
 
-Le site se présente avant tout comme un répertoire de sources annotées, de parcours et de plates-formes, dans lequel les utilisateurs-rices font des recherches pour avoir accès aux apprentissages souhaités.
+Le site se présente avant tout comme un répertoire de ressources annotées et de parcours, dans lequel les utilisateurs-rices font des recherches pour avoir accès aux apprentissages souhaités.
 Ce répertoire est accessible sous forme de wiki, toutes les entrées étant créables et modifiables à tout moment par les utilisateurs-rices eux-mêmes.
-La distinction entre *sources*, *parcours* et *plates-formes* est soulignée par un code couleur repris sur toutes les pages du site (le choix des couleurs n'a pas encore été fait).
+La distinction entre les différents types de *ressources* et les *parcours* est soulignée par un code couleur repris sur toutes les pages du site (le choix des couleurs n'a pas encore été fait).
 
-Pour chaque type de source, une application de visionnage, adaptée à la présence d'annotations, sera proposée sur le site. Les données de la source seront autant que possible stockées sur des sites extérieurs, et seules les annotations seront stockées sur notre serveur et ajoutées à la volée lors du visionnage. L'interface devra aussi permettre la modification et l'ajout d'annotations.
+Pour chaque type de ressource, une application de visionnage, adaptée à la présence d'annotations, sera proposée sur le site. Les données de la ressource seront autant que possible stockées sur des sites extérieurs, et seules les annotations seront stockées sur notre serveur et ajoutées à la volée lors du visionnage. L'interface devra aussi permettre la modification et l'ajout d'annotations.
 
-Les parcours et les plates-formes seront représentées par des espaces organisés comme des bureaux virtuels, où pourront être disposées des applettes, chacune répondant à une fonction bien précise : agenda, forum, source... Pour représenter au mieux le parcours ou la plate-forme, les applettes pourront être déplacées sur le bureau virtuel et leurs relations pourront être indiquées grâce à des connecteurs graphiques (lignes, flèches...).
+Les parcours seront représentés par des espaces organisés comme des bureaux virtuels, où pourront être disposées les ressources qui les composent. Pour représenter au mieux le parcours, 
+les ressources pourront être déplacées sur le bureau virtuel et leurs relations pourront être indiquées grâce à des connecteurs graphiques (lignes, flèches...).
 
 ## La page d'accueil
 
@@ -141,52 +141,47 @@ D'autres fonctions sont envisageables:
 ## Résultats d'une recherche
 
 La page de résultats présente les entrées correspondant à la recherche effectuée,
-en utilisant un code couleur pour distinguer les plates-formes, les parcours et les sources.
+en utilisant un code couleur pour distinguer les parcours et les ressources.
 La colonne de gauche permet de filtrer les résultats.
 Il faudra bien soigner le filtre temporel qui est essentiel pour les gens dont l'emploi du temps est bien rempli. Je pense à un système de type Doodle, où l'utilisateur indiquera ses disponibilités jour par jour, heure par heure, et où seuls les résultats comportant des initiatives compatibles sont ensuite affichés. Pour les utilisateurs inscrits, il y aura un système de sauvegarde de ce Doodle pour qu'on n'ait pas à le ressaisir à chaque recherche.
 
 ![zoning de la page de résultats](http://farm8.staticflickr.com/7437/10538541225_39fbc5ca66.jpg)
 
-## Page d'une plate-forme
-
-La colonne de gauche se présente comme une entrée d'annuaire amélioriée, rassemblant les informations factuelles sur la plate-forme.
-La partie de droite correspond à l'espace virtuel de la plate-forme sur "Les apprentisseurs", et permet de pointer vers les différents contenus associés, comme des parcours, des forums, des médias divers...
-
-![zoning de la page d'une plate-forme](http://farm6.staticflickr.com/5538/10538643575_d57a3bd2c7.jpg)
-
 ## Page d'un parcours
 
-L'idée serait d'organiser l'espace numérique d'un parcours sous forme de réseau fléché, reliant différentes sources.
+La colonne de gauche se présente comme une entrée d'annuaire amélioriée, rassemblant les informations factuelles sur le parcours.
+La partie de droite correspond à l'espace virtuel du parcours sur "Les apprentisseurs", et permet de pointer vers les différentes ressources associées.
+L'idée serait d'organiser l'espace numérique d'un parcours sous forme de réseau fléché, reliant différentes ressources.
 
 ![zoning de la page d'un parcours](http://farm6.staticflickr.com/5537/10538581374_4572e1ea9a.jpg)
 
-## Page d'une initiative
+## Page d'une rencontre
 
-L'accès à la page d'une initiative pourrait éventuellement être retreint à ses participantEs, c'est une question à débattre...
+L'accès à la page d'une rencontre pourrait éventuellement être retreint à ses participantEs, c'est une question à débattre... Il semble important en tout cas de laisser cette possibilité, pour des raisons de non-mixité choisie, de protection de la vie privée...
 
-![zoning de la page d'une initiative](http://farm3.staticflickr.com/2856/10570734285_516231951f.jpg)
+![zoning de la page d'une rencontre](http://farm3.staticflickr.com/2856/10570734285_516231951f.jpg)
 
-## Page d'une source textuelle
+## Page d'une ressource textuelle
 
 Le texte au format HTML est affiché au centre et les annotations dans les marges.
 Suivant les possibilités techniques, on pourra aussi ajouter des surlignages, souslignages, etc.
 A priori en utilisant PDF.js on pourra aussi visualiser des documents PDF de cette façon.
 
-![zoning de la page d'une source images](http://farm4.staticflickr.com/3775/10539708066_896d6bf162.jpg)
+![zoning de la page d'une ressource images](http://farm4.staticflickr.com/3775/10539708066_896d6bf162.jpg)
 
-## Page d'une source images
+## Page d'une ressource images
 
 On aura des annotations textuelles dans la marge, et il serait aussi bien de pouvoir dessiner des trucs par dessus l'image, pour attirer l'attention sur certaines zones, etc.
 
-![zoning de la page d'une source images](http://farm4.staticflickr.com/3673/10570733495_359583c930.jpg)
+![zoning de la page d'une ressource images](http://farm4.staticflickr.com/3673/10570733495_359583c930.jpg)
 
-## Page d'une source vidéo
+## Page d'une ressource vidéo
 
 Au moment de la création d'une annotation, on spécifie un intervalle de temps pendant lequel elle doit s'afficher. Pour simplifier l'affichage, il devrait y avoir un certain nombre de "zones d'annotation" fixes (4 dans l'exemple ci-dessous), qui peuvent chacune recevoir soit un texte, soit une image.
 
-![zoning de la page d'une source vidéo](http://farm3.staticflickr.com/2822/10571011393_5d0bcd4234.jpg)
+![zoning de la page d'une ressource vidéo](http://farm3.staticflickr.com/2822/10571011393_5d0bcd4234.jpg)
 
-## Page d'une source humaine
+## Page d'une ressource humaine
 
 Les fonctions de ce type de page ne sont pas encore définies très précisément.
 Il ne faut pas non plus que le site se facebookise.
@@ -198,7 +193,7 @@ Ces annotations ne sont pas là pour permettre à de soit-disant autorités de j
 mais bien pour répondre aux questions "Comment mieux apprendre de ces personnes?" et "Qu'ai-je appris de cette personnne?".
 En gros, l'idée de ces annotations serait d'évoluer vers un système qui remplace la 'notation' et donc les diplômes. Tout cela est à réfléchir.
 
-![zoning de la page d'une source humaine](http://farm3.staticflickr.com/2884/10538543195_946d38e83a.jpg)
+![zoning de la page d'une ressource humaine](http://farm3.staticflickr.com/2884/10538543195_946d38e83a.jpg)
 
 # Charte
 
@@ -217,8 +212,8 @@ c'est-à-dire, selon nous, qui respectent la charte suivante:
 
 À partir du moment où des données sont mises en ligne, se pose la question de limiter ou non leur visibilité à certaines catégories d'utilisat-rice-eur-s.
 Le principe choisi consiste à rendre tout le contenu complètement public, **sauf** :
-* les pages d'initiative, dont la visibilité peut être restreinte au moment de leur création,
-* certaines données sur les sources humaines, qui ne peuvent être ajoutées que par la personne elle-même (voir plus bas).
+* les pages de rencontres, dont la visibilité peut être restreinte au moment de leur création,
+* certaines données sur les ressources humaines, qui ne peuvent être ajoutées que par la personne elle-même (voir plus bas).
 
 Cela implique qu'en dehors de ces deux cas, aucune données 'sensible' ne doit pouvoir être publiée sans l'accord des personnes concernées.
 
@@ -227,8 +222,8 @@ Cela implique qu'en dehors de ces deux cas, aucune données 'sensible' ne doit p
 Les utilisat-rice-eur-s réguli-er-ère-s peuvent se créer des comptes sur le site.
 Cela leur permet de:
 * retrouver des listes de pages favorites,
-* s'identifier lors de la participation à des initiatives (si souhaité)
-* ajouter des données personnelles à leur référencement en tant que source humaine
+* s'identifier lors de la participation à des rencontres (si souhaité)
+* ajouter des données personnelles à leur référencement en tant que ressource humaine
 
 ## Parcours automatique
 
@@ -237,10 +232,10 @@ Cela permettre de revenir facilement en arrière (un peu comme l'historique du n
 Ce parcours personnel n'est bien sûr pas accessibles aux autres.
 Mais à tout moment, une procédure très simple permet de lui donner un nom et de le rendre public pour en faire profiter les autres.
 
-## Participation à des initiatives
+## Participation à des rencontres
 
-La participation à une initiative peut être soit laissées en accès complètement ouvert, soit soumise à l'approbation des personnes déjà participant-e-s. Cette approbation peut se faire soit au consensus, soit par une seule personne (co-optation).
-La visibilité de chaque élément présent sur la page d'une initiative (forum, agenda...) peut ensuite être restreinte aux participant-e-s.
+La participation à une rencontre peut être soit laissées en accès complètement ouvert, soit soumise à l'approbation des personnes déjà participant-e-s. Cette approbation peut se faire soit au consensus, soit par une seule personne (co-optation).
+La visibilité de chaque élément présent sur la page d'une rencontre (forum, agenda...) peut ensuite être restreinte aux participant-e-s.
 Ce système permet en particulier de proposer des évènements non-mixtes.
 
 # Quelques références
