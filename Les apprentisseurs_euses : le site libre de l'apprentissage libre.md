@@ -251,6 +251,7 @@ Ce système permet en particulier de proposer des évènements non-mixtes.
 
 * [Projet relatif à l'instruction publique présenté par Condorcet en avril 1792](http://www.assemblee-nationale.fr/histoire/7ed.asp)
 * [Ivan Illich, Deschooling Society (1971)](http://ournature.org/~novembre/illich/1970_deschooling.html)
+* [Jules Ferry, le racisme laic](http://www.contreculture.org/AG%20Ferry.html)
 * *La production de l'idéologie dominante*, Pierre Bourdieu et Luc Boltanski, Raisons d'agir (2009)
 * *Généalogie des équipements collectifs . [1] . L' école primaire*, Anne Querrien, CERFI (1975) : sur les racines politiques et idéologiques du mouvement d'étatisation de l'école primaire en France au XIXè siècle.
 * [Manifeste](http://www.peuple-et-culture.org/IMG/pdf/manifeste_de_peuple_et_culture.pdf) de *Peuple et culture*, réseau d'éducation populaire issu de la résistance en France pendant la guerre de 39-45,
