@@ -281,6 +281,7 @@ Ce système permet en particulier de proposer des évènements non-mixtes.
 * [Conférence de Bernard Stiegler](http://www.youtube.com/watch?v=1r0SZA_LOuU) : dans le cadre de SOS Amitié. Au départ il pose le lien entre un défaut de transmission chronique des savoirs même très basiques (par exemple en ce qui concerne le soin des jeunes enfants) et l'augmentation de la grande solitude et de l'exclusion. Le reste de la conférence concerne les réseaux sociaux internet.
 * [Encore Bernard Stiegler](http://www.youtube.com/watch?v=7sTVEN4BTi8) : sur l'opposition "top-down" /"bottom-up" et son dépassement
 * [Le générique du dessin animé "Le collège fou, fou, fou"](http://www.youtube.com/watch?v=jLR6guqEF3Y)
+* Entrevue avec André Stern, [Je ne suis jamais allé à l'école](https://www.youtube.com/watch?v=x24qJGFR0Y8).
 
 ## Sites internet
 
